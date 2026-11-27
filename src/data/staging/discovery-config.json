@@ -13,7 +13,31 @@
     "lexica.art",
     "meigen.ai"
   ],
-  "updated_at": "2026-11-27",
+  "updated_at": "2026-11-28",
   "updated_by": "curation-visual-audit-cron",
-  "rationale": "Visual audit 2026-11-27: IDs 563/564 shipped with picsum.photos placeholder images (0% prompt match) -> source/keyword blacklisted. lexica.art and meigen.ai delivered 100% renderable, high-fidelity assets (6/6) -> preferred."
+  "rationale": "Visual audit 2026-11-28 (7 cards, IDs 542-562): 4 PASS / 2 WARN / 1 FAIL, 7/7 images render. No new source or keyword blacklisting: picsum.photos remains the only genuinely bad source and is already blocked. Remaining defects are prompt-fidelity (typography/brand text/canvas) on an otherwise sound source, so they are queued for regeneration instead of blacklisting the source - blacklisting meigen.ai would lose 4 of 7 good cards.",
+  "regeneration_queue": [
+    {
+      "id": "551",
+      "title": "Nike Lumina Futuristic Advertisement",
+      "reason": "3/10: palette, wardrobe, light trails and NIKE/LUMINA typography all off-spec",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "542",
+      "title": "Luxury Glamour Portrait",
+      "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared",
+      "added": "2026-11-28"
+    }
+  ],
+  "review_flags": {
+    "typography_heavy_prompts": {
+      "note": "Cards whose prompt demands exact brand wordmarks or dense poster copy render garbled/absent text on GPT Image (meigen.ai). Route these to a stronger text-rendering model or require manual visual sign-off before publishing.",
+      "evidence_ids": [
+        "543",
+        "551"
+      ]
+    },
+    "hotlink_dependency": "All sampled cards serve remote CDN images (images.meigen.ai, image.lexica.art); public/thumbs is empty. Localize assets to remove single-point-of-failure."
+  }
 }

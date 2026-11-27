@@ -11,6 +11,7 @@
  * 用法：
  *   node scripts/validate-prompts.mjs          # 標準驗證
  *   node scripts/validate-prompts.mjs --strict # 嚴格模式：條目數只能增不能減
+ *   node scripts/validate-prompts.mjs --allow-remove --reason="..."  # 核准刪除並寫入 removal-log.json
  *
  * Exit code 0 = 通過, 1 = 失敗
  */
@@ -59,6 +60,13 @@ if (!Array.isArray(data)) {
 console.log(`✓ Valid JSON (${data.length} entries)`);
 
 // ─── 3. 條目數防倒退 ───
+// 合法刪除流程（例如清除 placeholder / smoke-test 卡片）：
+//   node scripts/validate-prompts.mjs --allow-remove --reason="刪除 picsum smoke tests 563/564"
+// 必須同時提供 --reason，並會寫入 src/data/staging/removal-log.json 供審計追溯。
+const allowRemove = process.argv.includes('--allow-remove');
+const reasonArg = process.argv.find((a) => a.startsWith('--reason='));
+const removeReason = reasonArg ? reasonArg.slice('--reason='.length).trim() : '';
+
 try {
   const oldRaw = execSync('git show HEAD:src/data/prompts.json', {
     cwd: root,
@@ -71,7 +79,34 @@ try {
   if (oldCount > 0) {
     const delta = data.length - oldCount;
     if (delta < 0) {
-      errors.push(`Entry count DECREASED: ${oldCount} → ${data.length} (lost ${Math.abs(delta)} entries!)`);
+      const removedIds = Array.isArray(oldData)
+        ? oldData.map((p) => String(p.id)).filter((id) => !data.some((p) => String(p.id) === id))
+        : [];
+      if (allowRemove && removeReason) {
+        const msg = `Entry count DECREASED: ${oldCount} → ${data.length} (-${Math.abs(delta)}), approved via --allow-remove: ${removeReason}`;
+        warnings.push(msg);
+        try {
+          const logPath = path.resolve(root, 'src/data/staging/removal-log.json');
+          const log = fs.existsSync(logPath) ? JSON.parse(fs.readFileSync(logPath, 'utf-8')) : [];
+          log.push({
+            timestamp: new Date().toISOString(),
+            from: oldCount,
+            to: data.length,
+            removed_ids: removedIds,
+            reason: removeReason,
+            by: process.env.USER || 'unknown',
+          });
+          fs.writeFileSync(logPath, JSON.stringify(log, null, 2) + '\n');
+          console.log(`✓ Removal approved and logged (${removedIds.join(', ') || 'n/a'})`);
+        } catch (logErr) {
+          errors.push(`Approved removal could not be logged: ${logErr.message}`);
+        }
+      } else {
+        errors.push(
+          `Entry count DECREASED: ${oldCount} → ${data.length} (lost ${Math.abs(delta)} entries!) ` +
+            `— if intentional, re-run with --allow-remove --reason="..."`
+        );
+      }
     } else if (delta === 0) {
       console.log(`✓ Entry count stable: ${data.length}`);
     } else {

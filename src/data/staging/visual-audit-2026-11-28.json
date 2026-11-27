@@ -1,0 +1,133 @@
+{
+  "audit_date": "2026-11-28",
+  "trigger": "cron: curation visual audit",
+  "sampling": {
+    "source_file": "src/data/staging/delivery_log.json",
+    "entries_in_last_7_days": 0,
+    "last_delivery_log_entry": "2026-08-17T14:50:38",
+    "fallback": "delivery_log.json has not been appended since 2026-08-17; sampled the most recent un-audited IDs 542-562, deliberately excluding yesterday's sample (546/549/553/555/559/561/563/564).",
+    "note": "Repo had 5 commits on 2026-11-27 AFTER the previous audit (dedup, WebP thumbs, no-referrer hotlink bypass, monetization). Those changes were re-verified here."
+  },
+  "method": {
+    "vision_tool": "vision_analyze FAILED (401 Invalid JWT serialization from nvidia/nemotron-3.5-super-vl). Routed around via direct api.deepseek.com call to model 'deepseek-flash' (input_modalities includes image).",
+    "objective_checks": [
+      "HTTP status of source asset",
+      "Content-Type",
+      "byte size",
+      "pixel dimensions vs declared canvas",
+      "live detail-page <title> and <img> markup"
+    ],
+    "cross_validation": "Model-reported canvas mismatch on ID 542 independently confirmed by sips (800x1200 vs declared 1200x1200), so vision judgements are treated as reliable."
+  },
+  "sample": [
+    {
+      "id": "543",
+      "title": "Surreal Commercial Beverage Poster",
+      "source": "meigen.ai",
+      "model": "GPT Image",
+      "score": 8,
+      "result": "PASS",
+      "verdict": "Renders correctly; deep-green poster + coffee cup ecosystem present.",
+      "issues": "'STAR' wordmark occluded/unlegible, unrequested male model dominates, extra icon row/copy."
+    },
+    {
+      "id": "544",
+      "title": "Selfie of D.Va (Overwatch)",
+      "source": "lexica.art",
+      "model": "Aperture",
+      "score": 9,
+      "result": "PASS",
+      "verdict": "Clean, on-model character selfie, 1664x2496.",
+      "issues": "none"
+    },
+    {
+      "id": "554",
+      "title": "Nuclear cloud influencer selfie",
+      "source": "lexica.art",
+      "model": "Aperture",
+      "score": 8,
+      "result": "PASS",
+      "verdict": "Concept fully realised, 1664x2496.",
+      "issues": "perfect smoke-ring halo; mirrored figures in sunglasses reflections"
+    },
+    {
+      "id": "562",
+      "title": "Whimsical Magical Realism Portrait",
+      "source": "meigen.ai",
+      "model": "Nanobanana Pro",
+      "score": 9,
+      "result": "PASS",
+      "verdict": "Best-in-sample composite; Pixar character blends coherently.",
+      "issues": "slightly stiff hand/finger pinch"
+    },
+    {
+      "id": "550",
+      "title": "Cinematic Lifestyle Portrait with Anime Shadows",
+      "source": "meigen.ai",
+      "model": "GPT Image",
+      "score": 6,
+      "result": "PASS_WITH_WARNING",
+      "verdict": "Usable lifestyle shot but drifted from spec.",
+      "issues": "subject crouching not standing; wall covered in doodles (not minimalist); cat wears unspec'd plaid bandana; lighting is spotlight not crisp diagonal golden hour"
+    },
+    {
+      "id": "542",
+      "title": "Luxury Glamour Portrait",
+      "source": "meigen.ai",
+      "model": "GPT Image",
+      "score": 6,
+      "result": "PASS_WITH_WARNING",
+      "verdict": "Attractive but wrong canvas: declared 1200x1200 square, delivered 800x1200 (2:3).",
+      "issues": "aspect-ratio contract broken; heavy glam makeup vs 'natural smooth'; hair part off-centre"
+    },
+    {
+      "id": "551",
+      "title": "Nike Lumina Futuristic Advertisement",
+      "source": "meigen.ai",
+      "model": "GPT Image",
+      "score": 3,
+      "result": "FAIL",
+      "verdict": "Off-brand: palette, wardrobe, motion effect and typography all diverge; would damage gallery credibility.",
+      "issues": "orange/mint instead of magenta->sapphire; no light trails (splash instead); mint windbreaker+orange shorts instead of holographic white tech hoodie/iridescent tights; 'NIKE' block sans not serif; 'LUMINA' absent, stray 'GLOW' text"
+    }
+  ],
+  "metrics": {
+    "sampled": 7,
+    "pass": 4,
+    "pass_with_warning": 2,
+    "fail": 1,
+    "strict_pass_rate": "57%",
+    "effective_pass_rate": "86%",
+    "render_ok": "7/7 (HTTP 200, image/jpeg, 800x1200 -> 1664x2496)",
+    "seo_title_ok": "7/7 (real per-card <title>, confirming the 2026-11-27 async-params fix holds live)",
+    "hotlink_risk": "7/7 images are remote hotlinks (images.meigen.ai / image.lexica.art); no local copies, public/thumbs is empty. A CDN-side change or referrer block would blank the gallery."
+  },
+  "actions": {
+    "blacklisted_sources_added": [],
+    "blacklisted_keywords_added": [],
+    "preferred_sources_added": [],
+    "rationale": "No new blacklist entries: every failure this round is model prompt-fidelity on a sound source, not low-quality sourcing. picsum.photos was already blacklisted on 2026-11-27 and remains the only true bad source.",
+    "regeneration_queue": [
+      {
+        "id": "551",
+        "reason": "score 3/10 - brand/palette/typography divergence; regenerate before featuring",
+        "source": "meigen.ai",
+        "model": "GPT Image"
+      },
+      {
+        "id": "542",
+        "reason": "canvas contract violated (800x1200 vs declared 1200x1200 square)",
+        "source": "meigen.ai",
+        "model": "GPT Image"
+      }
+    ]
+  },
+  "open_findings": [
+    "delivery_log.json still stale since 2026-08-17 - the deploy pipeline never appends, so last-7-days sampling is structurally impossible. This audit is the 2nd consecutive run to fall back.",
+    "vision_analyze is broken estate-wide (401 from nvidia vision provider) - every future visual audit will silently fail unless fixed or re-routed.",
+    "IDs 563/564 (picsum.photos placeholders) are STILL live (HTTP 200) from yesterday's open finding; removal remains blocked by the entry-count guard in validate-prompts.mjs.",
+    "src/data/staging/pending_prompts.json: 5/5 entries still point at picsum.photos.",
+    "meigen.ai 'GPT Image' cards show a repeat pattern: complex typography/brand-text prompts (543 STAR wordmark, 551 NIKE/LUMINA) lose or garble the text. Typography-heavy prompts should be generated on a different model or manually reviewed.",
+    "All 7 sampled cards hotlink remote CDN images; public/thumbs is empty despite the 2026-11-27 WebP thumbnail commit."
+  ]
+}

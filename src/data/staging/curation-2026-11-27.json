@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-11-27-01",
+    "title": "Opaline Cast Glass — Material Study 01",
+    "full_prompt": "Extreme macro material study of a hand-cast opalescent glass panel standing upright on a matte graphite plinth, hyper-tactile material-study photography, 3 mm translucent edge glowing faintly, olive-green mineral veining suspended inside clear resin, micro-bubbles and kiln-fire haze frozen in the mass, single raking strip light from behind at 25 degrees, controlled dimensional shadows, cyan caustic refraction spilling across the plinth, black seamless backdrop, 100 mm macro lens, f/11, focus-stacked, 8k, ultra-detailed surface, no text.",
+    "negative_prompt": "text, watermark, logo, signature, hands, people, clutter, oversaturated colors, HDR halo, plastic sheen, dust, fingerprints, scratches, cartoon, illustration, low resolution, blurry, heavy bokeh smear",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Vertical 2:3 still life: a single upright slab of pale opal glass on black, olive-green veins glowing like agate, one razor-thin caustic light streak on the plinth. Clean, expensive, museum-catalogue energy. Dominant palette: near-black, opal white, olive, single cyan accent.",
+    "expected_visual": "A quiet, expensive-looking material portrait — reads as a real studio capture, with subsurface depth you can almost touch.",
+    "anatomy": {
+      "subject": "Hand-cast opalescent glass panel on graphite plinth",
+      "style": "Hyper-Tactile Material Study / industrial product photography",
+      "technical": "100mm macro, f/11, focus-stacked, raking strip light 25°, cyan caustic, black seamless"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Hyper-Tactile Materiality (Civitai hyperrealism tag: 'Translucent Colored Glass', 'Balls of Chrome Steel'; 'material study' trending in 2026 product AI)",
+    "created_at": "2026-11-27"
+  },
+  {
+    "id": "curation-2026-11-27-02",
+    "title": "Titanium & Borosilicate Manifold",
+    "full_prompt": "Studio product photograph of a precision-machined grade-5 titanium valve body bolted to a blown borosilicate glass chamber, industrial material study, anisotropic brushed grain with visible CNC tooling arcs, temper-color iridescence along the weld seams, gunmetal anodizing with pale cyan gaskets, large 45-degree softbox plus black negative-fill flags, hard rim kicker separating metal from background, micro-scratches and a thin film of machine oil catching the light, 85 mm tilt-shift, f/16, 8k, extremely detailed, matte charcoal background, no text.",
+    "negative_prompt": "fantasy, neon glow, cyberpunk clutter, plastic toy look, mirror-chrome sphere, text, watermark, people, hands, oversaturated, bloom, lens flare, cartoon, low detail, warped geometry, floating parts",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Three-quarter product shot: brushed titanium hardware clamped to a glass tube, oil film shimmering on the machined face, deep shadow separation from charcoal backdrop. Palette: gunmetal, steel white, one cold cyan gasket. Spec-sheet precision.",
+    "expected_visual": "Engineering-grade hero shot — every tooling mark legible, weight and tolerances implied rather than stated.",
+    "anatomy": {
+      "subject": "Machined titanium valve body + borosilicate chamber",
+      "style": "Industrial material study / precision hardware editorial",
+      "technical": "85mm tilt-shift, f/16, 45° softbox + negative fill, hard rim kicker, anisotropic metal BRDF"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Hyper-Tactile Materiality — machined-metal realism favoured by 2026 hyperrealism LoRAs (ProtoVision XL, Detailed Perfection)",
+    "created_at": "2026-11-27"
+  },
+  {
+    "id": "curation-2026-11-27-03",
+    "title": "Mycelium-Algae Structural Panel",
+    "full_prompt": "Macro material study of a load-bearing architectural panel grown from mycelium composite fused with translucent algae-glass, solarpunk eco-futurist design, ivory fungal fibers interlaced with living green micro-channels, brass mounting lugs and terracotta ceramic ribs, warm late-afternoon sunlight raking across the surface at 20 degrees with soft green bounce fill from a moss wall, visible spore texture and condensation beads, gentle ambient occlusion in the fibre valleys, 100 mm macro lens, f/8, focus-stacked, editorial natural light, 8k, no text.",
+    "negative_prompt": "cyberpunk, neon, chrome, plastic, raw concrete brutalism, text, watermark, people, hands, rot, mold, slime, oversaturated green, cartoon, low resolution, blurry, cluttered background",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Close macro of an ivory fibrous panel threaded with glowing green capillaries, brass fixings and terracotta edges, warm amber side light, moss-green bounce. Palette: ivory, moss, brass, terracotta. Reads as a hopeful material, not a sci-fi prop.",
+    "expected_visual": "Solarpunk with engineering credibility — a grown material that looks specifiable, warm instead of neon, hopeful instead of dystopian.",
+    "anatomy": {
+      "subject": "Mycelium + algae-glass composite structural panel",
+      "style": "Solarpunk eco-futurist material study (Art Nouveau organic line, honest materials)",
+      "technical": "100mm macro, f/8, raking 20° sun, moss bounce fill, condensation detail, 8k"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "free",
+    "source_trend": "Solarpunk / Bio-Organic — '2026's most hopeful eco-futurist look' (Design Drop), currently 0 solarpunk entries in gallery = clean gap",
+    "created_at": "2026-11-27"
+  }
+]
