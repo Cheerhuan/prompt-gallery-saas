@@ -1,6 +1,7 @@
 {
   "blacklisted_sources": [
-    "picsum.photos"
+    "picsum.photos",
+    "threads.net"
   ],
   "blacklisted_keywords": [
     "smoke test",
@@ -10,12 +11,11 @@
     "lorem ipsum image"
   ],
   "preferred_sources": [
-    "lexica.art",
     "meigen.ai"
   ],
-  "updated_at": "2026-11-28",
+  "updated_at": "2026-11-30",
   "updated_by": "curation-visual-audit-cron",
-  "rationale": "Visual audit 2026-11-28 (7 cards, IDs 542-562): 4 PASS / 2 WARN / 1 FAIL, 7/7 images render. No new source or keyword blacklisting: picsum.photos remains the only genuinely bad source and is already blocked. Remaining defects are prompt-fidelity (typography/brand text/canvas) on an otherwise sound source, so they are queued for regeneration instead of blacklisting the source - blacklisting meigen.ai would lose 4 of 7 good cards.",
+  "rationale": "Visual audit 2026-11-30 (7 cards sampled from the only in-window prod cohort, 540-562 imported 2026-11-27; delivery_log.json still stale since 2026-08-17): 5 PASS / 2 WARN / 0 FAIL, 7/7 pages HTTP 200, 7/7 images decoded (200 no-referrer), 7/7 local thumbs present, 7/7 detail layouts clean at 1280px, 0 overflow. Source demotion, not blacklisting: lexica.art removed from preferred_sources. Cumulative 6-card lexica sample across 11-29 + 11-30 audits = 3 WARN (545 neon-sign gibberish, 553 Otomo prompt rendered as CG, 557 missing Princess Peach + 'Familly' sign copy) vs meigen 1 WARN out of 9. meigen GPT-Image/Nanobanana rendered dense poster copy correctly (543 Starbucks poster 10/10 fidelity, all four bottom-strip lines legible), so capture-heavy sources keep their weight. No new blacklisted_sources: no sampled card failed to render; the 11 known dead-asset ids (41, 141-149, 498) are unchanged and were addressed on 11-29. No new blacklisted_keywords, deliberately: the only recurring defect is in-image typography/anatomy on style-reference prompts, which no single token isolates - 'poster' matches 144 live cards, 'typography' 106, 'logo' 49, so a keyword gate would delete mostly good content. Handled instead via review_flags + regeneration_queue.",
   "regeneration_queue": [
     {
       "id": "551",
@@ -28,16 +28,65 @@
       "title": "Luxury Glamour Portrait",
       "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared",
       "added": "2026-11-28"
+    },
+    {
+      "id": "561",
+      "title": "Vibrant Expressive Portrait",
+      "reason": "fidelity 7/10: expression reads neutral instead of 'wonder', background poster copy is AI gibberish (audit 2026-11-29)",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "545",
+      "title": "Vintage blue haze smokey bar room with kirby playing billiards",
+      "reason": "quality 7/10: neon-sign text garbled, cue-stick/limb junction unnatural (audit 2026-11-29)",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "557",
+      "title": "Awkward family holiday photo with Mario clearly uncomfortable in formal wear",
+      "reason": "fidelity 6/10: Princess Peach absent (prompt names her as the one forcing smiles) and the background sign text reads 'Familly' gibberish (audit 2026-11-30)",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "553",
+      "title": "Design an astronaut in Katsuhiro Otomo style flying in dark space.",
+      "reason": "style fidelity 2-3/10: renders as photoreal CG astronaut (no cel shading, no line art) instead of Otomo/Akira hand-drawn anime. Image quality itself 9/10 and renders fine, so this is a prompt/model routing problem - needs a style-anchor image or an anime-tuned model, not a new source (audit 2026-11-30)",
+      "added": "2026-11-30"
     }
   ],
   "review_flags": {
     "typography_heavy_prompts": {
-      "note": "Cards whose prompt demands exact brand wordmarks or dense poster copy render garbled/absent text on GPT Image (meigen.ai). Route these to a stronger text-rendering model or require manual visual sign-off before publishing.",
+      "note": "Cards whose prompt demands exact brand wordmarks or dense poster/neon copy. Two distinct outcomes now proven: on meigen GPT-Image the copy lands (543 Starbucks poster: 'STAR', top pill, all four bottom-strip lines legible -> 10/10), on lexica/Aperture it garbles (545 neon sign, 557 'Familly'). Route lexica-sourced text-heavy prompts to a text-capable model or require manual visual sign-off before publishing.",
       "evidence_ids": [
         "543",
-        "551"
+        "545",
+        "551",
+        "557",
+        "561"
       ]
     },
-    "hotlink_dependency": "All sampled cards serve remote CDN images (images.meigen.ai, image.lexica.art); public/thumbs is empty. Localize assets to remove single-point-of-failure."
+    "broken_legacy_images": {
+      "note": "11 live cards cannot render any image and fall back to ResilientImage's 'Preview Unavailable' block: 141-149 store Threads post URLs (text/html, now blacklisted), 41 (images.pexels.com 404) and 498 (image.lexica.art 404) point at deleted assets. None of the 11 has a local thumb in public/images/thumbs. Fix by regenerating the asset or re-hosting a local thumb; do not re-import from threads.net.",
+      "ids": [
+        "41",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "498"
+      ]
+    },
+    "hotlink_dependency": "Sampled 11-30: all 7 cards have local WebP thumbs (551 and 564 too). images.meigen.ai still returns 403 with a Referer and 200 without (verified again on 540/543/560/562); every <img> sets referrerPolicy='no-referrer', so live rendering is safe. Remaining no-thumb set is unchanged at 13 cards: 41, 141-149, 498 (dead assets) plus 563/564 (picsum smoke tests).",
+    "style_reference_mismatch": {
+      "note": "Short one-clause 'in <artist> style' prompts from lexica lose the style entirely: 553 asked for Katsuhiro Otomo and delivered a photoreal CG render (cel shading=no, line art=no, style fidelity 2/10) while still scoring 9/10 on raw image quality. Quality rubrics that only score 'is it pretty' will pass these, so style fidelity must be graded separately. Fix at import: reject bare 'in X style' prompts or expand them into concrete technique/linework descriptions.",
+      "evidence_ids": [
+        "553"
+      ]
+    }
   }
 }

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-11-28-01",
+    "title": "Instrument-Grade Monospace Faceplate — Code Brutalism 01",
+    "full_prompt": "Product still life of a 2U brushed 6061-aluminium instrumentation faceplate standing upright on a bare board-formed concrete slab, technical-mono / code-brutalist industrial design language, matte anodised surface with CNC-chamfered edges and visible horizontal tooling grain on the bevel, engraved monospaced tick scales and index marks only (no words, no lettering), two rows of mil-spec 13-pin connectors and one machined toggle switch, faint verdigris oxidation tracing the thread roots, hard raking light from a 45-degree strip softbox with black negative fill on the right, dimensional shadow falling across the concrete, colour-neutral 5600 K, no gloss, no gradient, no reflections, 90 mm tilt-shift lens, f/11, focus-stacked front to back, 8k, ultra-detailed surface.",
+    "negative_prompt": "text, words, lettering, watermark, logo, signature, glowing neon, lens flare, HDR halo, plastic sheen, oversaturated colours, chromatic aberration, dust, fingerprints, people, hands, messy background, cartoon, illustration, low resolution, blurry",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 3:2, eye-level product capture: raw aluminium panel centred on pale grey concrete, wall of concrete behind, one hard shadow to the left. Palette: cool aluminium, cement grey, single spot of verdigris green, zero saturation elsewhere. Text-free: scales and ticks only.",
+    "expected_visual": "Reads as a photograph of real lab hardware, not a render - the cold, instrumented counterpoint to glossy AI product shots.",
+    "anatomy": {
+      "subject": "Brushed aluminium 2U instrumentation faceplate on concrete",
+      "style": "Technical Mono / Code Brutalism applied to industrial product photography",
+      "technical": "90mm tilt-shift, f/11, focus-stacked, 45 degree raking strip softbox + black negative fill, 5600 K"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Technical Mono / Code Brutalism - Medium 'Aesthetics in the AI era: visual trends for 2026' (monospaced, high-contrast, command-line authenticity); Canva 2026 'Imperfect by Design' report. Gap check 2026-11-28: 'brutal' = 1 hit, 'cyber-industrial' = 0 hits in 564 cards.",
+    "created_at": "2026-11-28"
+  },
+  {
+    "id": "curation-2026-11-28-02",
+    "title": "Unfired Clay & Lime Plaster — Anti-Polish Study 02",
+    "full_prompt": "Material still life of an unglazed stoneware vessel beside a hand-cast lime plaster block, anti-polish raw-authenticity aesthetic, thumb-pressed coil marks and a visible throwing spiral on the clay body, hairline kiln cracks and one chipped rim left unrepaired, lime plaster showing trowel strokes, pinholes and mineral bloom, matte surface with zero specular highlight, single 60 x 90 cm softbox at 40 degrees from camera-left plus a white bounce card at 1.2 m to lift the shadow side, warm 4800 K daylight balance, subtle dust in the crevices, 100 mm macro lens, f/16, focus-stacked, neutral sand-and-chalk palette, 8k, ultra-detailed, no text.",
+    "negative_prompt": "text, watermark, logo, glossy glaze, plastic sheen, HDR, oversaturated, colour cast, studio gradient backdrop, perfect symmetry, machine-perfect edges, people, hands, clutter, cartoon, illustration, low resolution, blurry",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Square 1:1 still life on a plain plaster shelf: one unglazed buff-clay vessel (12 cm) and one pale lime-plaster block, both with visible hand tooling, lit from camera-left with a long soft shadow. Palette: chalk white, raw umber, buff. No glaze, no gloss, no props.",
+    "expected_visual": "A ceramics-brand catalogue image that sells provenance and craft rather than sheen - the anti-polish answer to hyper-gloss product renders.",
+    "anatomy": {
+      "subject": "Unglazed stoneware vessel with lime plaster block",
+      "style": "Anti-Polish Raw Authenticity / wabi-sabi material study",
+      "technical": "100mm macro, f/16, focus-stacked, 60x90cm softbox at 40 degrees + 1.2m bounce, 4800 K"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Canva 2026 Newsroom 'Imperfect by Design' (imperfection as authenticity; organic and imperfect design) + Adobe 2026 trend 5 'Organic and imperfect design'. Gap check 2026-11-28: 'mineral' 0, 'beeswax' 0, 'terrarium' 0 hits - no craft-material cards in 564 entries.",
+    "created_at": "2026-11-28"
+  },
+  {
+    "id": "curation-2026-11-28-03",
+    "title": "Hazed Beeswax Monolith — Dreamy Eerie Softness 03",
+    "full_prompt": "Cinematic interior still of a single 2.4-metre translucent beeswax monolith standing in an empty salt-white room, dreamy and eerie softness aesthetic, wax body with subsurface scattering and a faint amber core glow, surface half-melted where it meets the floor, low-contrast pastel palette of chalk white, warm ivory and dusty rose, light from a single 1200 W source bounced through a 3 x 3 m silk at 30 degrees camera-right, one quarter Black Pro-Mist filter blooming the highlights, long soft shadow with no hard edge, 40 mm lens, f/2.8, 1/60 s, ISO 200, subtle 35 mm film grain, 4:5 vertical, 8k, no text.",
+    "negative_prompt": "text, watermark, logo, harsh contrast, crushed blacks, HDR halo, neon, plastic sheen, oversaturated colours, sharp digital edges, geometric background, people, hands, props, clutter, cartoon, illustration, low resolution, oversharpened",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Vertical 4:5, empty white-plaster room with a soft floor shadow: one amber-white wax monolith (2.4 m tall) centred, glowing faintly from within, edges hazed by atmosphere. Palette: chalk, ivory, dust-rose. Feels like a perfume campaign shot at dawn.",
+    "expected_visual": "Sells atmosphere over product - an uncanny, quiet frame that a fragrance or gallery brand could run as a full-page ad.",
+    "anatomy": {
+      "subject": "Translucent beeswax monolith in an empty salt-white room",
+      "style": "Dreamy & Eerie Softness / cinematic still-life",
+      "technical": "40mm, f/2.8, 1/60s, ISO 200, 1200W through 3x3m silk at 30 degrees, 1/4 Black Pro-Mist, 35mm grain"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "free",
+    "source_trend": "Canva 2026 'Reality Warp' + Medium 'Dreamy & Eerie Softness' (soft diffuse light, pastel low-contrast, uncanny undertone; +220% YoY searches for liminal/uncanny). Gap check 2026-11-28: 'beeswax' 0 hits, 'solarpunk' 0 hits.",
+    "created_at": "2026-11-28"
+  }
+]

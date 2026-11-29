@@ -1,0 +1,148 @@
+{
+  "audit_date": "2026-11-29",
+  "auditor": "curation-visual-audit-cron",
+  "live_site": "https://cheerhuan.github.io/prompt-gallery-saas",
+  "sampling": {
+    "requested": "5-10 prompt ids deployed in the last 7 days",
+    "delivery_log": "src/data/staging/delivery_log.json has exactly 1 entry (2026-08-17, ids 563/564 smoke tests) - stale, no 7-day window available",
+    "fallback": "newest production batch committed 2026-11-27/28: sampled 8 ids 545,546,547,548,549,552,558,561",
+    "method": "random-free contiguous sample of the newest coherent curation batch (portraits + campaigns), avoiding the 2 known picsum smoke cards"
+  },
+  "checks": {
+    "http": {
+      "pages_200": "8/8",
+      "original_images_200_or_200_noreferrer": "8/8",
+      "local_thumbs_200": "8/8",
+      "note": "images.meigen.ai returns 403 if a Referer is sent; site sets referrerPolicy=no-referrer -> 200. Verified both ways."
+    },
+    "browser_cdp": {
+      "engine": "Chrome 158 headless via DevTools Protocol",
+      "images_decoded": "8/8 detail pages (naturalWidth>0)",
+      "broken_images": 0,
+      "layout_overflow": 0,
+      "horizontal_scroll": "scrollWidth == innerWidth on all 9 pages incl. homepage"
+    },
+    "vision": {
+      "tool": "vision_analyze unavailable (401 Invalid JWT from configured nvidia vision endpoint); worked around by calling NVIDIA integrate API directly with nvidia/nemotron-3.5-super-vl-120b-a12b",
+      "rubric": "render_ok + visual_quality(1-10) + prompt_fidelity(1-10); PASS>=8/8, WARN 6-7, FAIL<=5"
+    }
+  },
+  "results": [
+    {
+      "id": "545",
+      "title": "Vintage blue haze smokey bar room with kirby playing billiards",
+      "variant": "lexica",
+      "quality": 7,
+      "fidelity": 8,
+      "verdict": "WARN",
+      "defects": [
+        "neon sign text garbled",
+        "cue/limb junction unnatural"
+      ]
+    },
+    {
+      "id": "546",
+      "title": "A matte black sports car tears through a dense autumn forest",
+      "variant": "lexica",
+      "quality": 9,
+      "fidelity": 8,
+      "verdict": "PASS",
+      "defects": [
+        "camera slightly side-rear vs tight chase",
+        "motion blur implied not rendered"
+      ]
+    },
+    {
+      "id": "547",
+      "title": "Kjeldsens Danish Butter Cookies Campaign",
+      "variant": "meigen",
+      "quality": 8,
+      "fidelity": 8,
+      "verdict": "PASS",
+      "defects": []
+    },
+    {
+      "id": "548",
+      "title": "Dreamy Low-Angle Selfie with Doodles",
+      "variant": "meigen",
+      "quality": 8,
+      "fidelity": 9,
+      "verdict": "PASS",
+      "defects": [
+        "selfie arm cropped",
+        "style leans anime"
+      ]
+    },
+    {
+      "id": "549",
+      "title": "Avant-Garde Home Brand Campaign",
+      "variant": "meigen",
+      "quality": 8,
+      "fidelity": 9,
+      "verdict": "PASS",
+      "defects": [
+        "small spec text gibberish"
+      ]
+    },
+    {
+      "id": "552",
+      "title": "A cat taking a selfie with the chicago bean",
+      "variant": "lexica",
+      "quality": 8,
+      "fidelity": 9,
+      "verdict": "PASS",
+      "defects": [
+        "selfie device not visible"
+      ]
+    },
+    {
+      "id": "558",
+      "title": "Moody Cinematic Portrait",
+      "variant": "meigen",
+      "quality": 8,
+      "fidelity": 9,
+      "verdict": "PASS",
+      "defects": [
+        "fingers slightly indistinct"
+      ]
+    },
+    {
+      "id": "561",
+      "title": "Vibrant Expressive Portrait",
+      "variant": "meigen",
+      "quality": 8,
+      "fidelity": 7,
+      "verdict": "WARN",
+      "defects": [
+        "expression neutral not wonder",
+        "background text gibberish"
+      ]
+    }
+  ],
+  "summary": {
+    "sampled": 8,
+    "pass": 6,
+    "warn": 2,
+    "fail": 0,
+    "pass_rate": 75,
+    "render_rate": 100,
+    "layout_failures": 0
+  },
+  "side_findings": [
+    "11 live cards render ResilientImage 'Preview Unavailable': 141-149 (Threads post URLs stored as image, text/html), 41 (pexels 404), 498 (lexica 404).",
+    "delivery_log.json not written by the deploy pipeline since 2026-08-17 - audit sampling had to fall back to git recency.",
+    "2 picsum 'Industrial Smoke Test' cards (563/564) remain in production and in the 5-item pending queue; validator needs --allow-remove + reason to drop them.",
+    "0/564 records carry width/height; detail pages still render at natural ratio (verified 1199x675 landscape, drift 0), so no crop bug - only missing CLS hints."
+  ],
+  "config_changes": {
+    "blacklisted_sources_added": [
+      "threads.net"
+    ],
+    "blacklisted_keywords_added": [],
+    "preferred_sources_added": [],
+    "regeneration_queue_added": [
+      "561",
+      "545"
+    ]
+  }
+}

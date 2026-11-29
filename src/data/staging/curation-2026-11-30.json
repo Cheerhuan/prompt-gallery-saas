@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-11-30-01",
+    "title": "Mycelium Crown — Grown Packaging Shell, 100mm Stack",
+    "full_prompt": "Macro material study of a protective packaging shell grown rather than moulded: hemp-hurd substrate bound into a solid block by white mycelium skin, one face sawn open so the cross-section shows the fibre lattice fusing into a felted white rind about 3mm thick. Shot on a 100mm macro lens at f/13, focus-stacked from 22 frames so both the cut face and the front rind edge stay sharp. A single raking strip light at 30 degrees camera-left skims the rind to expose its chalky 8-percent-reflectance surface, with a 1/8 white bounce card on the floor front-right lifting the shadow side just enough to read fibre direction. Two condensation beads sit on the rind, each holding one pixel of specular, proving the material is still biologically active. Colour is honest under 5600K: hemp tan, bone white, faint grey-green at the edges. Copy-stand perspective, no styling props.",
+    "negative_prompt": "polystyrene foam, styrofoam beads, plastic blister, glossy varnish, wet-look sheen, HDR halo, bloom, oversaturated, dusty studio haze, text, watermark, logo, hands, cartoon, 3d render, CGI, generic stock mockup, shallow depth of field mush",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 3:2. Shell sits slightly off-centre, sawn cross-section facing camera at three-quarter angle so the fibre lattice and white rind both read. Palette: hemp tan, bone white, grey-green edge. Dominant material read = matte, fibrous, chalky, visibly grown not moulded. Light: one hard raking strip at 30 degrees camera-left, deep near-black falloff right, faint white bounce at floor level, no environment, no props.",
+    "expected_visual": "A biofabrication proof shot — the cross-section is the claim (fibre bound by fungal skin) so packaging, furniture and materials brands can show a plastic-free protective shell without stock-photo cliches.",
+    "anatomy": {
+      "subject": "Mycelium-grown packaging shell with sawn cross-section revealing hemp fibre lattice",
+      "style": "Biofabricated material study, catalogue science photography",
+      "technical": "100mm macro, f/13, 22-frame focus stack, raking strip at 30 degrees camera-left, 1/8 bounce front-right floor, 5600K, copy-stand perspective, 3:2"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Bio-Organic / biomaterial wave: mycelium composites now commercialised for protective packaging (Ecovative Mushroom Packaging, clients incl. Dell/Steelcase; Univ. of Bath My-Pack programme replacing polystyrene). Gap check 2026-11-30: 'mycel' 0, 'fungal' 0, 'biofabric' 0, 'spore' 0 hits in prompts.json — clean gap, and no overlap with 11-27 glass/titanium, 11-28 clay/beeswax, 11-29 forged steel/riso/salt.",
+    "created_at": "2026-11-30"
+  },
+  {
+    "id": "curation-2026-11-30-02",
+    "title": "Algae Curtain Pavilion — 18:40 Dusk Facade",
+    "full_prompt": "A vertical living facade built from borosilicate glass tubes, each roughly 90mm in diameter and capped with hand-riveted brass manifolds, running floor to soffit in a tight rhythm across a lime-plaster wall. The tubes are filled with actively photosynthesising chlorella culture, so the low dusk sun at 4 degrees above the horizon passes through and throws green caustic bands onto the plaster, while the tube edges act as cylindrical lenses that compress the skyline into 20mm-wide bright seams. Moss has colonised the lower mortar joints in irregular patches, terracotta ferrules carry fine crazing, brass shows fingerprint-level patina. Shot on a 35mm tilt-shift at f/8 with 4mm of front rise to keep verticals true, camera at chest height 3.5m back from the wall. Mixed 4300K ambient with 3200K warm spill from an interior doorway at frame right, two-stop graduated neutral density to hold the flare where the sun clips the top row, no fill, 200-speed grain, slight handheld imperfection.",
+    "negative_prompt": "neon cyberpunk, chrome, mirror glass, sci-fi spaceship, dead brown plants, plastic ivy, HDR halo, bloom, teal-orange grade, lens flare starbursts, oversaturated greenery, people, crowds, signage, text, watermark, video game render, flat overcast light, fish-eye distortion",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 16:9. Camera square to the facade, glass tubes filling the middle two-thirds, one interior doorway glow at frame right as the warm counterpoint. Palette: chartreuse-green algae, verdigris brass, warm terracotta, lime-plaster cream, sky reading as sky not screen. Dominant material read = wet glass with living content behind it, patinated metal, dry moss. Light: single 4-degree dusk sun through the tubes, hard green caustics on plaster, deep shade in the joints, thin atmospheric haze.",
+    "expected_visual": "Solarpunk that reads as an engineered building rather than a fantasy city — usable as an architecture-firm hero plate or an ESG report cover because the technology on show is real (algae bioreactor glazing).",
+    "anatomy": {
+      "subject": "Algae-bioreactor glass curtain facade with brass manifolds and moss in the mortar joints",
+      "style": "Solarpunk architectural realism, documentary dusk photography",
+      "technical": "35mm tilt-shift, f/8, 4mm front rise, camera at 3.5m, sun at 4 degrees, 4300K + 3200K spill, 2-stop GND, no fill, 200-speed grain, 16:9"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Solarpunk / eco-futurism named '2026's most hopeful eco-futurist look' (Design Drop: brass, terracotta, moss, amber late-afternoon light, Art Nouveau tendrils instead of hard cyberpunk right angles) + algae bioreactor glazing as a real building technology. Gap check: 'solarpunk' 0, 'algae' 0, 'brass' 0, 'terracotta' 0, 'moss' 0, 'pavilion' 0 hits — the single largest untouched style gap in prompts.json.",
+    "created_at": "2026-11-30"
+  },
+  {
+    "id": "curation-2026-11-30-03",
+    "title": "Lichen-Brass Symbiont — Botanical Field Plate 03",
+    "full_prompt": "An archival botanical field plate documenting a speculative symbiont: foliose lichen with chartreuse lobes colonising a capillary trellis drawn in brass, rendered as a 19th-century copperplate engraving. Hand-inked stipple and cross-hatch build the lobe volume, a single watercolour wash carries verdigris, chartreuse and terracotta into the hatch, and the plate mark is debossed 0.4mm into 300gsm rag paper whose tooth interrupts the mid-tone hatching. A ruled measurement scale and plate number sit inside a thin double margin, inked by hand rather than typeset. Captured as a flat copy-stand scan with a 50mm macro at f/8, raking light at 15 degrees from the left so the plate mark and the ink relief both catch shadow, 5600K fully even illumination, no perspective, sheet filling the frame with a 6mm paper edge.",
+    "negative_prompt": "digital vector, gradient mesh, drop shadow, glossy poster paper, mockup perspective, curled page, photorealistic 3d render, comic book style, neon colour, holographic foil, gibberish typography, watermark, low resolution, oversaturated wash, clip-art leaves",
+    "category": "illustration",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 4:5. Dead-flat scan, zero perspective, single specimen centred with the brass trellis entering from the lower left and the lichen mass filling the upper two-thirds. Palette: chartreuse and sage lichen, verdigris brass, terracotta hatch, warm off-white rag paper. Dominant read = real ink on real paper plus watercolour wash, visible plate mark and paper tooth. Light: even 5600K copy-stand plus one 15-degree raking source to reveal the deboss.",
+    "expected_visual": "Gives editorial, packaging and biotech clients a 'science archive' illustration language for speculative biology — credible enough for a journal cover, distinctive enough that it cannot be mistaken for generated fantasy art.",
+    "anatomy": {
+      "subject": "Foliose lichen colony growing on a brass capillary trellis, documented as a specimen",
+      "style": "19th-century copperplate botanical illustration with watercolour wash",
+      "technical": "50mm macro, f/8, flat copy-stand scan, raking light at 15 degrees left, 5600K, 300gsm rag, 0.4mm plate mark, 4:5 portrait"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Bio-Organic axis paired with the 2026-2027 tactile-print wave (paper stock, print grain, real-ink imperfection) and the Arts-and-Crafts honest-material read that Design Drop identifies as solarpunk's visual root. Gap check: 'lichen' 0, 'botanical plate' 0, 'engraving' 0, 'copperplate' 0 hits; distinct from 11-29's risograph poster (different print process, different filter).",
+    "created_at": "2026-11-30"
+  }
+]

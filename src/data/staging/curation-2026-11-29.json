@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-11-29-01",
+    "title": "Hamon Temper Line — Forged Blade Macro 01",
+    "full_prompt": "Extreme close-up of a hand-forged san-mai gyuto blade resting on 3mm plate glass, photographed with a 100mm macro lens at f/11, focus-stacked from 14 frames. A single raking strip light at 25 degrees from the left reveals the hamon temper line as a soft cloudy boundary where hardened martensite meets pearlite; the dark-finished spine shows anisotropic brushed grain whose density shifts with viewing angle. Residual sharpening oil beads into capillary droplets along the shinogi ridge, each bead holding a one-pixel specular highlight. The same blade still reads correctly at macro, mid-range and full-frame distance. Neutral 5200K white balance, uncoated steel reading grey-green, no ambient fill.",
+    "negative_prompt": "plastic sheen, mirror-perfect chrome, HDR halo, bloom, oversaturated, lens flare, text, watermark, logo, fingerprints, dust, motion blur, cartoon, 3d render, anime gloss, generic product mockup",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 3:2. Single forged blade diagonal across frame on plate glass, upper third occupied by the hamon boundary in crisp macro detail. Palette: cool graphite grey, steel green-grey, single amber odour of sharpening oil. Dominant material read = machined steel, matte not glossy. Light: one raking strip at 25 degrees camera-left, hard shadow edge, glass floor giving a faint dark reflection, everything else falling to near-black.",
+    "expected_visual": "Reads as a knife-maker's material proof sheet — the temper line and grain are the product claim, which is what premium cutlery and EDC brands need for catalogue and e-commerce hero shots.",
+    "anatomy": {
+      "subject": "Hand-forged san-mai gyuto blade with visible hamon temper line",
+      "style": "Industrial material-study macro photography, catalogue science",
+      "technical": "100mm macro, f/11, 14-frame focus stack, raking strip light at 25 degrees, 5200K, no fill, 3:2 landscape"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Anti-Algorithm / Material Behaviour (Civitai article 28578, Apr 2026: 'cracks follow stress patterns; gold doesn't just glow - it fractures along fault lines' + 3-Distance Method for scale consistency). Gap check 2026-11-29: 'hamon' 0 hits, 'knife' 0 hits, 'anodiz' 0 hits in prompts.json.",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "curation-2026-11-29-02",
+    "title": "Two-Ink Overprint — Off-Register Poster 02",
+    "full_prompt": "Flat-bed scan of a 300gsm uncoated poster printed with exactly two spot inks, fluorescent pink and ink black, on a risograph duplicator. The black layer is misregistered by 0.6mm to the right of the pink layer so every edge carries a doubled fringe. An 85 lpi halftone at 60 percent coverage breaks into visible rosettes inside the large type block; ink wicks 0.2mm into the paper fibre on the uncoated stock and the sheet tooth shows through mid-tones as speckled grain. Captured with a 50mm macro lens at f/8 on a copy stand lit by two 5200K diffused panels at 45 degrees, perfectly even with no falloff, poster filling the frame edge to edge with a 4mm paper border.",
+    "negative_prompt": "gradient mesh, digital glow, gaussian noise overlay, inkjet CMYK, glossy coated paper, holographic foil, emboss, drop shadow, angled mockup perspective, curling page, text gibberish, watermark, low resolution, oversaturated neon",
+    "category": "illustration",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 4:5. Dead-flat scan, zero perspective. Dominant read = real ink on real paper: visible halftone rosettes, doubled fringe on every edge, paper tooth in the mid-tones. Palette strictly two inks (fluorescent pink + ink black) on warm off-white stock. Light is technical and even - copy stand, no shadow, no vignette.",
+    "expected_visual": "Gives designers a reproducible 'printed, not rendered' poster look — the off-register fringe is the tell that separates tactile print texture from digital gradient art for zines, indie labels and brand campaigns.",
+    "anatomy": {
+      "subject": "Two-ink risograph poster with deliberately misregistered layers",
+      "style": "Tactile print texture / tactile print process documentation",
+      "technical": "50mm macro, f/8, flat copy-stand scan, two 5200K diffused panels at 45 degrees, 85 lpi halftone, 0.6mm misregistration, 300gsm uncoated, 4:5 portrait"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "2026-2027 print-texture wave: 'Tactile print textures - paper stock, print grain, risograph-style overprint, halftone dots, the slightly off-register look of real ink' (supaslides 2027 trend report) + Instagram 2026 design trend roundup ('less polished, more distinctive... Riso'). Gap check: 'risograph' 0, 'two-ink' 0, 'letterpress' 0, 'paper fiber' 0 in prompts.json.",
+    "created_at": "2026-11-29"
+  },
+  {
+    "id": "curation-2026-11-29-03",
+    "title": "Brine Evaporation Salt Crust — Dawn Scale Study 03",
+    "full_prompt": "Dawn over an active salt evaporation pan, shot on a 40mm anamorphic lens at f/2.8 from 40cm above the crust line. A low sun at 8 degrees grazes the surface, catching the raised polygon ridges of crystallised halite in warm amber while the shallow brine film in the troughs mirrors the cool pre-dawn sky, splitting a single frame into two colour temperatures. Capillary wicking stains the crystal edges rust-orange where iron-rich clay meets the brine. Anamorphic distortion is corrected only partially, so the horizon curves gently. Foreground crystal facets resolve at macro scale while the pan's grid geometry still reads at full frame. 3200K key, no fill, thin atmospheric haze, fine 400-speed grain.",
+    "negative_prompt": "snow field, sandy beach, desert dune, tourism brochure, HDR halo, flat overcast light, plastic sheen, CGI terrain, video game render, teal-orange grade, text, watermark, people, buildings, birds, oversaturated",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 21:9. Camera just above crust height so the foreground polygons dominate the lower third and the pan grid recedes to a low horizon. Palette: warm amber salt vs cool steel-blue brine, one rust-orange wicking stain as accent. Dominant material read = crystalline halite, sharp faceted, wet film on it. Light: single 8-degree dawn sun raking right-to-left, long micro-shadows behind each ridge, atmosphere hazing the far edge.",
+    "expected_visual": "A mineral-extraction landscape that feels measured rather than scenic — usable as a campaign backdrop for salt, wellness or mineral brands, and as a documentary title-sequence plate.",
+    "anatomy": {
+      "subject": "Active salt evaporation pan with crystallised halite polygon crust and brine film",
+      "style": "Cinematic material landscape, documentary naturalism",
+      "technical": "40mm anamorphic, f/2.8, camera 40cm above crust, sun at 8 degrees, 3200K, no fill, haze, 400-speed grain, 21:9"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Anti-Algorithm Material Behaviour + scale-consistency axis (Civitai 28578, '3-Distance Method': macro / mid / full-frame must agree), paired with the Q4 2026 mineral-and-craft palette. Gap check: 'brine' 0, 'salt flat' 0, 'tufa' 0, 'travertine' 0, 'algae' 0 in prompts.json — clean gap, and distinct from 2026-11-27's glass/titanium and 2026-11-28's clay/beeswax batches.",
+    "created_at": "2026-11-29"
+  }
+]
