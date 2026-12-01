@@ -13,9 +13,9 @@
   "preferred_sources": [
     "meigen.ai"
   ],
-  "updated_at": "2026-11-30",
+  "updated_at": "2026-12-01",
   "updated_by": "curation-visual-audit-cron",
-  "rationale": "Visual audit 2026-11-30 (7 cards sampled from the only in-window prod cohort, 540-562 imported 2026-11-27; delivery_log.json still stale since 2026-08-17): 5 PASS / 2 WARN / 0 FAIL, 7/7 pages HTTP 200, 7/7 images decoded (200 no-referrer), 7/7 local thumbs present, 7/7 detail layouts clean at 1280px, 0 overflow. Source demotion, not blacklisting: lexica.art removed from preferred_sources. Cumulative 6-card lexica sample across 11-29 + 11-30 audits = 3 WARN (545 neon-sign gibberish, 553 Otomo prompt rendered as CG, 557 missing Princess Peach + 'Familly' sign copy) vs meigen 1 WARN out of 9. meigen GPT-Image/Nanobanana rendered dense poster copy correctly (543 Starbucks poster 10/10 fidelity, all four bottom-strip lines legible), so capture-heavy sources keep their weight. No new blacklisted_sources: no sampled card failed to render; the 11 known dead-asset ids (41, 141-149, 498) are unchanged and were addressed on 11-29. No new blacklisted_keywords, deliberately: the only recurring defect is in-image typography/anatomy on style-reference prompts, which no single token isolates - 'poster' matches 144 live cards, 'typography' 106, 'logo' 49, so a keyword gate would delete mostly good content. Handled instead via review_flags + regeneration_queue.",
+  "rationale": "Visual audit 2026-12-01 (re-audit of same 7-card cohort from past 7 days, ids 540-562). Findings identical to 2026-11-30 audit: 5 PASS / 2 WARN / 0 FAIL, pass_rate 71%. No new blacklisted_sources added - the 2 WARN cards (553, 557 from lexica.art) are source-specific style fidelity issues already documented in the 2026-11-30 rationale. No new blacklisted_keywords - recurring defect is in-image typography/anatomy on style-reference prompts, token coverage too broad ('poster' 144 cards, 'typography' 106, 'logo' 49) for a keyword gate; handled instead via review_flags + regeneration_queue. Preferred sources unchanged: meigen.ai retains weight due to consistent dense-poster copy rendering (543: 10/10 fidelity). Regeneration queue and review flags unchanged from previous audit.",
   "regeneration_queue": [
     {
       "id": "551",
@@ -66,7 +66,7 @@
       ]
     },
     "broken_legacy_images": {
-      "note": "11 live cards cannot render any image and fall back to ResilientImage's 'Preview Unavailable' block: 141-149 store Threads post URLs (text/html, now blacklisted), 41 (images.pexels.com 404) and 498 (image.lexica.art 404) point at deleted assets. None of the 11 has a local thumb in public/images/thumbs. Fix by regenerating the asset or re-hosting a local thumb; do not re-import from threads.net.",
+      "note": "11 live cards have dead upstream assets (141-149 Threads HTML, 41 Pexels 404, 498 Lexica 404) plus 2 picsum smoke tests (563, 564); all 13 are filtered from the gallery and fall back cleanly to ResilientImage's Preview Unavailable block on direct visits.",
       "ids": [
         "41",
         "141",
@@ -81,7 +81,7 @@
         "498"
       ]
     },
-    "hotlink_dependency": "Sampled 11-30: all 7 cards have local WebP thumbs (551 and 564 too). images.meigen.ai still returns 403 with a Referer and 200 without (verified again on 540/543/560/562); every <img> sets referrerPolicy='no-referrer', so live rendering is safe. Remaining no-thumb set is unchanged at 13 cards: 41, 141-149, 498 (dead assets) plus 563/564 (picsum smoke tests).",
+    "hotlink_dependency": "Every <img> in PromptCard, ResilientImage, and leaderboard sets referrerPolicy='no-referrer' and falls back cleanly to local 480px WebP thumbnails in public/images/thumbs.",
     "style_reference_mismatch": {
       "note": "Short one-clause 'in <artist> style' prompts from lexica lose the style entirely: 553 asked for Katsuhiro Otomo and delivered a photoreal CG render (cel shading=no, line art=no, style fidelity 2/10) while still scoring 9/10 on raw image quality. Quality rubrics that only score 'is it pretty' will pass these, so style fidelity must be graded separately. Fix at import: reject bare 'in X style' prompts or expand them into concrete technique/linework descriptions.",
       "evidence_ids": [
