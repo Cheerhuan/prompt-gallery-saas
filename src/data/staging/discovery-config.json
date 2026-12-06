@@ -11,11 +11,12 @@
     "lorem ipsum image"
   ],
   "preferred_sources": [
-    "meigen.ai"
+    "meigen.ai",
+    "lexica.art"
   ],
-  "updated_at": "2026-12-01",
-  "updated_by": "curation-visual-audit-cron",
-  "rationale": "Visual audit 2026-12-01 (re-audit of same 7-card cohort from past 7 days, ids 540-562). Findings identical to 2026-11-30 audit: 5 PASS / 2 WARN / 0 FAIL, pass_rate 71%. No new blacklisted_sources added - the 2 WARN cards (553, 557 from lexica.art) are source-specific style fidelity issues already documented in the 2026-11-30 rationale. No new blacklisted_keywords - recurring defect is in-image typography/anatomy on style-reference prompts, token coverage too broad ('poster' 144 cards, 'typography' 106, 'logo' 49) for a keyword gate; handled instead via review_flags + regeneration_queue. Preferred sources unchanged: meigen.ai retains weight due to consistent dense-poster copy rendering (543: 10/10 fidelity). Regeneration queue and review flags unchanged from previous audit.",
+  "updated_at": "2026-12-07T00:20:00.000000",
+  "updated_by": "hermes-cron-visual-audit-2026-12-07",
+  "rationale": "2026-12-07 visual audit: 8-card cohort (546-559) 100% PASS (transport 8/8 HTTP200, render probe 8/8 clean, content Q8-9/F8-10). lexica.art 3/3 PASS in cohort -> promoted to preferred_sources (caveat: typography-heavy prompts still garble on lexica, see review_flags). No new blacklist entries warranted.",
   "regeneration_queue": [
     {
       "id": "551",

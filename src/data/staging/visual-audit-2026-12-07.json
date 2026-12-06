@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-07",
+  "type": "visual-audit",
+  "cohort_ids": [
+    "546",
+    "547",
+    "548",
+    "549",
+    "550",
+    "552",
+    "554",
+    "559"
+  ],
+  "sample_size": 8,
+  "layers": {
+    "transport": {
+      "checked": 8,
+      "passed": 8,
+      "note": "all HTTP 200 image/jpeg, 94KB-686KB, 0.09-1.16s"
+    },
+    "render_probe": {
+      "checked": 8,
+      "passed": 8,
+      "note": "correct title/h1, 2-6 imgs, 0 broken, 0 notLoaded, no overflow, no placeholder, textLen 1283-2197"
+    },
+    "content_scoring": {
+      "checked": 8,
+      "passed": 8,
+      "note": "quality 8-9, fidelity 8-10, layout ok, verdict PASS x8"
+    }
+  },
+  "pass_rate": 1.0,
+  "per_card": {
+    "546": {
+      "source": "lexica.art",
+      "q": 9,
+      "fid": 9,
+      "verdict": "PASS"
+    },
+    "547": {
+      "source": "meigen.ai",
+      "q": 8,
+      "fid": 9,
+      "verdict": "PASS"
+    },
+    "548": {
+      "source": "meigen.ai",
+      "q": 8,
+      "fid": 9,
+      "verdict": "PASS"
+    },
+    "549": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 10,
+      "verdict": "PASS"
+    },
+    "550": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 10,
+      "verdict": "PASS"
+    },
+    "552": {
+      "source": "lexica.art",
+      "q": 8,
+      "fid": 9,
+      "verdict": "PASS"
+    },
+    "554": {
+      "source": "lexica.art",
+      "q": 9,
+      "fid": 9,
+      "verdict": "PASS"
+    },
+    "559": {
+      "source": "meigen.ai",
+      "q": 8,
+      "fid": 8,
+      "verdict": "PASS"
+    }
+  },
+  "optimization": {
+    "blacklist_added": [],
+    "keywords_added": [],
+    "preferred_added": [
+      "lexica.art"
+    ],
+    "reason": "lexica.art 3/3 cohort PASS (Q>=8); no low-quality/render-error cluster found"
+  },
+  "notes": [
+    "2 picsum smoke tests remain in live prompts.json (563, 564) - grandfathered, already flagged",
+    "5 staging pending_prompts use picsum placeholders - must regenerate real images before deploy (guard blocks via picsum.photos blacklist)",
+    "threads.net legacy cards 142-149 flagged by guard but grandfathered (pre-blacklist)"
+  ],
+  "verdict": "策展質量穩定"
+}
