@@ -1,0 +1,93 @@
+{
+  "date": "2026-12-10",
+  "type": "visual-audit",
+  "cohort_ids": [
+    "540",
+    "543",
+    "553",
+    "556",
+    "557",
+    "562"
+  ],
+  "sample_size": 6,
+  "sampling_basis": "6 of 7 cards from the 2026-12-06 deploy (only cohort within 7-day window; 560 not drawn); 4th audit of this cohort, includes 540 which had only the 12-08 cohort check",
+  "layers": {
+    "transport": {
+      "checked": 6,
+      "passed": 6,
+      "note": "all 6 upstream assets 200 image/jpeg via GET (lexica rejects HEAD with 405 - known quirk, GET verified); no 404, no empty shells; lexica asset ETags static -> grading variance is vision-side, not asset-side"
+    },
+    "render_probe": {
+      "checked": 6,
+      "passed": 6,
+      "note": "all 6 detail pages serve full SSG HTML (30-40KB), img/og:image mount the exact probed assets, Full Prompt + Anatomy blocks present, no Preview-Unavailable fallback, titles correct"
+    },
+    "content_scoring": {
+      "checked": 6,
+      "passed": 3,
+      "note": "meigen 3/3 PASS (Q8-9/F9-10); lexica 0/3 (553 F1, 556 F3, 557 F5) - same 2 defect classes as 12-08/12-09: anchor-ignoring + typography garble; no new failure modes"
+    }
+  },
+  "pass_rate": 0.5,
+  "render_pass_rate": 1.0,
+  "per_card": {
+    "540": {
+      "source": "meigen.ai",
+      "q": 8,
+      "fid": 9,
+      "verdict": "PASS",
+      "note": "hand-painted archive plate lands: B&W-readable silhouette, exaggerated gaunt portrait, strong negative space, archival caption crisp; cursive sub-line garbled, minor eyewear artifacts (first detailed probe; passed 12-08 cohort check)"
+    },
+    "543": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 10,
+      "verdict": "PASS",
+      "note": "all typography crisp (giant STAR, top pill STARBUCKS COFFEE, SIGNATURE ROAST, YOUR COFFEE IS A WORLD, 4-line bottom strip); surreal forest-in-cup + coffee waterfall + steam-to-clouds all present; 3rd consecutive perfect typography score"
+    },
+    "553": {
+      "source": "lexica.art",
+      "q": 8,
+      "fid": 1,
+      "verdict": "FAIL",
+      "note": "4th consecutive style failure (F2 11-29, F2 12-08, F3 12-09, F1 12-10): photoreal CG astronaut, zero cel-shading/line-art; raw quality still 8/10; already blacklisted ('katsuhiro otomo') + queued"
+    },
+    "556": {
+      "source": "lexica.art",
+      "q": 7,
+      "fid": 3,
+      "verdict": "FAIL",
+      "note": "3rd consecutive aesthetic failure (F6, F6, F3): wizard mid-volley subject lands but bootleg-VHS/2000s-zine grit absent (clean cinematic render), ad-board gibberish persists; already queued"
+    },
+    "557": {
+      "source": "lexica.art",
+      "q": 4,
+      "fid": 5,
+      "verdict": "FAIL",
+      "note": "conservative FAIL: Peach ABSENT (Luigi-in-tux instead; absent in 11-30, 12-08, 12-10 probes - 12-09 'Peach lands' was vision misread), banner gibberish ('from Family from Family to Ours Yours'), crown-on-Mario oddity, Q dropped to 4; same static ETag asset as 12-09 (Q9/F9-WARN) so grading variance is real - flagged in notes"
+    },
+    "562": {
+      "source": "meigen.ai",
+      "q": 8,
+      "fid": 9,
+      "verdict": "PASS",
+      "note": "photoreal girl matches wardrobe/hair spec, Pixar-style companion integrated via hair strand; cosmetic white sparkle bottom-right persists"
+    }
+  },
+  "source_scoreboard": {
+    "meigen.ai": "fidelity 12/12 across 4 audits (543 x3, 562 x3, 540 x2, 560 x2, 549, 550) - preferred source confirmed",
+    "lexica.art": "fidelity 0/9 across 3 audits on style/aesthetic/typography-anchored prompts (553/556/557); 3/3 PASS on 12-07 non-anchored cohort; conditional retention"
+  },
+  "optimization": {
+    "blacklist_added": [],
+    "keywords_added": [],
+    "preferred_added": [],
+    "reason": "no blacklist expansion: all 3 lexica failures are already regeneration-queued and their root cause is model routing on anchor-demanding prompts, not a source-general defect - blocking subject keywords ('gandalf', 'mario') would over-block healthy meigen cards. meigen reinforced as preferred (12/12). lexica kept with explicit demotion trigger recorded in review_flags.lexica_source_watch: any future fidelity failure on a NON-anchored lexica prompt demotes it from preferred_sources."
+  },
+  "notes": [
+    "pipeline alert: no new card deployments since 2026-11-30 (git log confirms; '每日Awesome Prompts匯入' cron no longer on scheduler; prompt-gallery-creative-engine last run 12-09 status=error) - cohort sampling is now 4x re-audit of the same 7 cards",
+    "regeneration_queue still unprocessed (7 items, oldest 11-28); 553/556/557 re-confirmation dates updated in discovery-config",
+    "557 grading variance documented: identical static asset scored Q9/F9-WARN (12-09) vs Q4/F5-FAIL (12-10); absent-Peach reading is consistent across 3 of 4 probes -> conservative FAIL stands"
+  ],
+  "verdict": "策展質量穩定（渲染層）；管線供應停滯需關注"
+}

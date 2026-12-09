@@ -1,57 +1,106 @@
 [
-  {
-    "timestamp": "2026-08-17T14:50:38.343007",
-    "count": 2,
-    "ids": [
-      "563",
-      "564"
-    ],
-    "status": "success"
-  },
-  {
-    "timestamp": "2026-11-30T14:50:38.343007",
-    "count": 7,
-    "ids": [
-      "540",
-      "543",
-      "553",
-      "556",
-      "557",
-      "560",
-      "562"
-    ],
-    "status": "success"
-  },
-  {
-    "timestamp": "2026-12-06T00:00:00.000000",
-    "count": 7,
-    "ids": [
-      "560",
-      "553",
-      "543",
-      "540",
-      "557",
-      "556",
-      "562"
-    ],
-    "status": "success"
-  },
-  {
-    "timestamp": "2026-12-07T00:20:00.000000",
-    "type": "visual-audit",
-    "count": 8,
-    "ids": [
-      "546",
-      "547",
-      "548",
-      "549",
-      "550",
-      "552",
-      "554",
-      "559"
-    ],
-    "status": "success",
-    "pass_rate": "100%",
-    "action": "preferred_sources += lexica.art"
-  }
+ {
+  "timestamp": "2026-08-17T14:50:38.343007",
+  "count": 2,
+  "ids": [
+   "563",
+   "564"
+  ],
+  "status": "success"
+ },
+ {
+  "timestamp": "2026-11-30T14:50:38.343007",
+  "count": 7,
+  "ids": [
+   "540",
+   "543",
+   "553",
+   "556",
+   "557",
+   "560",
+   "562"
+  ],
+  "status": "success"
+ },
+ {
+  "timestamp": "2026-12-06T00:00:00.000000",
+  "count": 7,
+  "ids": [
+   "560",
+   "553",
+   "543",
+   "540",
+   "557",
+   "556",
+   "562"
+  ],
+  "status": "success"
+ },
+ {
+  "timestamp": "2026-12-07T00:20:00.000000",
+  "type": "visual-audit",
+  "count": 8,
+  "ids": [
+   "546",
+   "547",
+   "548",
+   "549",
+   "550",
+   "552",
+   "554",
+   "559"
+  ],
+  "status": "success",
+  "pass_rate": "100%",
+  "action": "preferred_sources += lexica.art"
+ },
+ {
+  "timestamp": "2026-12-08T00:05:00.000000",
+  "type": "visual-audit",
+  "count": 7,
+  "ids": [
+   "540",
+   "543",
+   "553",
+   "556",
+   "557",
+   "560",
+   "562"
+  ],
+  "status": "success",
+  "pass_rate": "render 100% (7/7), content fidelity 57% (4/7)",
+  "action": "regeneration_queue += 556; lexica style-routing caveat extended; no blacklist changes"
+ },
+ {
+  "timestamp": "2026-12-09T00:23:59.000000",
+  "type": "visual-audit",
+  "count": 6,
+  "ids": [
+   "543",
+   "553",
+   "556",
+   "557",
+   "560",
+   "562"
+  ],
+  "status": "success",
+  "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
+  "action": "blacklisted_keywords += 'katsuhiro otomo' (553 3x-confirmed style failure); style_reference_mismatch flag updated; sources & regeneration_queue unchanged"
+ },
+ {
+  "timestamp": "2026-12-10T00:07:42.843610",
+  "type": "visual-audit",
+  "count": 6,
+  "ids": [
+   "540",
+   "543",
+   "553",
+   "556",
+   "557",
+   "562"
+  ],
+  "status": "success",
+  "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
+  "action": "no blacklist changes; lexica demotion trigger recorded (0/9 fidelity streak on anchored prompts, 12/12 meigen); regen-queue re-confirm dates updated; pipeline stall flagged (no new cards since 11-30)"
+ }
 ]
