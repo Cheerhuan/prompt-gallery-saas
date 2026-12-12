@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-13",
+  "cohort_note": "第 6 次稽核 2026-11-30 部署梯隊（無新部署；管線停滯持續）。本輪價值=持久性確認 + 2026-12-12 vision 503 延遲項補跑。",
+  "layers": {
+    "transport": "6/6 PASS (lexica GET 200 image/jpeg; meigen ranged GET 206; lexica HEAD=405 quirk 未誤報)",
+    "render_probe": "6/6 PASS (pages 200, 30-40KB, og:image + img mount 精確資產, Full Prompt/Anatomy 區塊在, 無 Preview Unavailable fallback)",
+    "content_scoring": "4/6 PASS (67%); 556 本輪 F9 PASS 與前 3 次 FAIL 矛盾 — 靜態 ETag 資產位元組不變，判為視覺判讀變異，維持佇列不改判"
+  },
+  "per_card": {
+    "543": {
+      "Q": 9,
+      "F": 10,
+      "verdict": "PASS",
+      "note": "Starbucks 海報排版全數到位；meigen 16/18 累計"
+    },
+    "553": {
+      "Q": 8,
+      "F": 2,
+      "verdict": "FAIL",
+      "note": "第 5 次連續 Otomo 風格失敗：仍為乾淨寫實 CG，HUD 文字亂碼。關鍵詞已黑名單，走重建佇列"
+    },
+    "556": {
+      "Q": 8,
+      "F": 9,
+      "verdict": "PASS(變異)",
+      "note": "本輪讀到 Gandalf 凌空踢球達標；與 12-08~12-10 F3-6 矛盾，ETag 相同 → 判讀變異，不改判不除名"
+    },
+    "557": {
+      "Q": 9,
+      "F": 5,
+      "verdict": "FAIL",
+      "note": "Princess Peach 仍缺席、招牌 'Familly' 亂碼再確認（第 4 次）"
+    },
+    "560": {
+      "Q": 9,
+      "F": 9,
+      "verdict": "PASS",
+      "note": "meigen 已知 sparkle 浮水印（化妝性瑕疵）"
+    },
+    "562": {
+      "Q": 8,
+      "F": 9,
+      "verdict": "PASS",
+      "note": "Pixar 迷你角色到位；髮絲/牙齒輕微 AI 痕跡"
+    }
+  },
+  "source_scoreboard": {
+    "meigen.ai": "3/3 PASS 本輪；累計 18/18（5 次稽核）— 持續首選",
+    "lexica.art": "1/2 本輪（1 變異）；錨點型 prompt 累計 1/11"
+  },
+  "optimization": {
+    "blacklist": "新增 0 個：553('katsuhiro otomo') 已於 12-09 入黑名單並由本輪再確認；557 的 'mario' 若封鎖會誤殺其他來源健康卡 — 維持 regeneration_queue 處理",
+    "sources": "不變。meigen reinforced；lexica 降級觸發條件未命中（本輪 lexica 失敗仍為錨點型 prompt）"
+  },
+  "pipeline_stall": "🚨 持續：最後一次卡片部署 2026-11-30（13 天前）。creative-engine cron 存在且 last_status=ok，但 git log 近 7 天僅 audit commits、無新卡片 commit — cron 有跑但未產出部署。僅通報不越權修復。",
+  "verdict": "策展質量總體穩定（meigen 全綠），lexica 錨點型缺陷第 5 次確認；渲染層零缺陷；管線停滯為最大風險。"
+}

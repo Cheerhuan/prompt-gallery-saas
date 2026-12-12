@@ -102,5 +102,52 @@
   "status": "success",
   "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
   "action": "no blacklist changes; lexica demotion trigger recorded (0/9 fidelity streak on anchored prompts, 12/12 meigen); regen-queue re-confirm dates updated; pipeline stall flagged (no new cards since 11-30)"
+ },
+ {
+  "timestamp": "2026-12-11T00:00:00.000000",
+  "type": "visual-audit",
+  "count": 5,
+  "ids": [
+   "540",
+   "543",
+   "553",
+   "556",
+   "560"
+  ],
+  "status": "success",
+  "pass_rate": "render 100% (5/5 pages 200, img mount exact assets, Full Prompt/Anatomy intact), content fidelity 60% (3/5: meigen 3/3 PASS - 540 9/10 archival plate, 543 10/10 all copy legible, 560 9.5/10 minor wardrobe deviation; lexica 0/2 - 553 F2 5th consecutive photoreal-CG Otomo failure + HUD gibberish, 556 F5 4th consecutive VHS-aesthetic-absent failure + ad-board gibberish)",
+  "action": "no blacklist/config changes (demotion trigger not met: both lexica failures are anchored prompts, trigger requires a non-anchored lexica failure); lexica anchored-fidelity streak now 0/12 across 4 audits; regen-queue unchanged"
+ },
+ {
+  "timestamp": "2026-12-12T00:09:00.000000",
+  "type": "visual-audit",
+  "count": 6,
+  "ids": [
+   "543",
+   "553",
+   "556",
+   "557",
+   "560",
+   "562"
+  ],
+  "status": "partial",
+  "pass_rate": "transport 100% (6/6 pages 200 after 301 redirect, all upstream img assets 200 image/jpeg, img tags mount exact assets, prompt blocks present), visual probe DEFERRED - vision backend 503 (content safety screening unavailable) across 4 retries over 5+ min",
+  "action": "no blacklist/config changes (zero new fidelity evidence possible this run); local probes cached at /tmp/audit/card_{543,553,556,557,560,562}.jpg for re-run; pipeline stall persists (no new cards since 11-30)"
+ },
+ {
+  "timestamp": "2026-12-13T00:30:00.000000",
+  "type": "visual-audit",
+  "count": 6,
+  "ids": [
+   "543",
+   "553",
+   "556",
+   "557",
+   "560",
+   "562"
+  ],
+  "status": "success",
+  "pass_rate": "transport 6/6, render 6/6, content 4/6 (67%; 556 PASS 為判讀變異，保守視角 3/6=50%)",
+  "action": "blacklist +0 (otomo 已入列並再確認；mario 不封鎖理由記錄於 audit), sources unchanged, regeneration_queue reasons re-confirmed; pipeline stall day 13"
  }
 ]
