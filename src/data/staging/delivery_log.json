@@ -149,5 +149,41 @@
   "status": "success",
   "pass_rate": "transport 6/6, render 6/6, content 4/6 (67%; 556 PASS 為判讀變異，保守視角 3/6=50%)",
   "action": "blacklist +0 (otomo 已入列並再確認；mario 不封鎖理由記錄於 audit), sources unchanged, regeneration_queue reasons re-confirmed; pipeline stall day 13"
+ },
+ {
+  "timestamp": "2026-12-14T00:30:00.000000",
+  "type": "visual-audit",
+  "count": 7,
+  "ids": [
+   "546",
+   "548",
+   "550",
+   "552",
+   "554",
+   "559",
+   "553"
+  ],
+  "status": "success",
+  "pass_rate": "transport 7/7, render 7/7, content 6/7 (86%; 553 為刻意抽入的對照組，lexica 非錨定 4/4 全 PASS)",
+  "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 全數通過）; 553 Otomo 第 6 次確認; pipeline stall 持續"
+ },
+ {
+  "timestamp": "2026-12-14T14:30:00.000000",
+  "type": "visual-audit",
+  "count": 9,
+  "ids": [
+   "541",
+   "542",
+   "544",
+   "545",
+   "551",
+   "553",
+   "555",
+   "558",
+   "561"
+  ],
+  "status": "success",
+  "pass_rate": "transport 9/9, render 9/9, content 7/9 (78%; 對照組 553 刻意抽入, 新鮮卡 7/8)",
+  "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 3/3 PASS）; 551 F2 第2次確認, 553 第7次確認, 542 canvas 違規機器再確認; probes cached /tmp/audit/card_*.img; pipeline stall day 14"
  }
 ]

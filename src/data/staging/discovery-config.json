@@ -1,111 +1,111 @@
 {
- "blacklisted_sources": [
-  "picsum.photos",
-  "threads.net"
- ],
- "blacklisted_keywords": [
-  "smoke test",
-  "smoke-test",
-  "picsum",
-  "dummy image",
-  "lorem ipsum image",
-  "katsuhiro otomo"
- ],
- "preferred_sources": [
-  "meigen.ai",
-  "lexica.art"
- ],
- "updated_at": "2026-12-13T00:30:00.000000",
- "updated_by": "hermes-cron-visual-audit-2026-12-13",
- "rationale": "2026-12-13 visual audit (補跑 12-12 vision-503 延遲項；第 6 次稽核 11-30 梯隊): transport+render 6/6, content 4/6. 553 Otomo-style 失敗第 5 次確認（黑名單關鍵詞已於 12-09 加入，維持）；557 Peach-absent + 'Familly' 亂碼第 4 次確認；556 本輪 F9 PASS 與前 3 次 FAIL 矛盾 — ETag 靜態資產，判為視覺判讀變異，維持佇列條目不除名。blacklist +0（'mario' 封鎖會誤殺非 lexica 健康卡）。sources 不變，lexica 降級觸發未命中。🚨 pipeline stall day 13: 無新卡片部署，creative-engine cron ok 但未產出 — 僅通報。",
- "regeneration_queue": [
-  {
-   "id": "551",
-   "title": "Nike Lumina Futuristic Advertisement",
-   "reason": "3/10: palette, wardrobe, light trails and NIKE/LUMINA typography all off-spec",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "542",
-   "title": "Luxury Glamour Portrait",
-   "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared",
-   "added": "2026-11-28"
-  },
-  {
-   "id": "561",
-   "title": "Vibrant Expressive Portrait",
-   "reason": "fidelity 7/10: expression reads neutral instead of 'wonder', background poster copy is AI gibberish (audit 2026-11-29)",
-   "added": "2026-11-29"
-  },
-  {
-   "id": "545",
-   "title": "Vintage blue haze smokey bar room with kirby playing billiards",
-   "reason": "quality 7/10: neon-sign text garbled, cue-stick/limb junction unnatural (audit 2026-11-29)",
-   "added": "2026-11-29"
-  },
-  {
-   "id": "557",
-   "title": "Awkward family holiday photo with Mario clearly uncomfortable in formal wear",
-   "reason": "fidelity 5/10: Princess Peach absent - confirmed in 3 of 4 probes (11-30, 12-08, 12-10; the 12-09 'Peach lands' reading was vision misread on the static asset) and background sign text is AI gibberish ('from Family from Family to Ours Yours'); Mario-crown oddity; probe variance on identical ETag asset documented (Q9 12-09 vs Q4 12-10) (2026-12-13: 第 4 次確認 — Peach 缺席 + 'Familly' 亂碼)",
-   "added": "2026-11-30"
-  },
-  {
-   "id": "553",
-   "title": "Design an astronaut in Katsuhiro Otomo style flying in dark space.",
-   "reason": "style fidelity 2-3/10: renders as photoreal CG astronaut (no cel shading, no line art) instead of Otomo/Akira hand-drawn anime. Image quality itself 9/10 and renders fine, so this is a prompt/model routing problem - needs a style-anchor image or an anime-tuned model, not a new source (audit 2026-11-30, re-confirmed 2026-12-08 F2, 2026-12-09 F3, 2026-12-10 F1: 4th consecutive, still photoreal CG) (2026-12-13: 第 5 次確認 F2)",
-   "added": "2026-11-30"
-  },
-  {
-   "id": "556",
-   "title": "A gritty late-night World Cup Final under flickering stadium floodlights. Ian McKellen as Gandalf from Lord of the Rings",
-   "reason": "fidelity 6/10: wizard-mid-volley subject lands (raw quality 9/10) but the requested 'gritty bootleg VHS / 2000s sports zine' aesthetic is completely absent (render is clean and polished), background ad-board text and jersey numbers are AI gibberish, lower legs/boots slightly elongated (audit 2026-12-08, re-confirmed 2026-12-09 F6, 2026-12-10 F3: aesthetic directive still ignored, ad-board gibberish persists) (2026-12-13: 判讀變異 — 本輪 F9 PASS 但 ETag 資產未變，維持佇列待 ≥3/4 一致性裁決)",
-   "added": "2026-12-08"
+  "blacklisted_sources": [
+    "picsum.photos",
+    "threads.net"
+  ],
+  "blacklisted_keywords": [
+    "smoke test",
+    "smoke-test",
+    "picsum",
+    "dummy image",
+    "lorem ipsum image",
+    "katsuhiro otomo"
+  ],
+  "preferred_sources": [
+    "meigen.ai",
+    "lexica.art"
+  ],
+  "updated_at": "2026-12-14T14:30:00.000000",
+  "updated_by": "hermes-cron-visual-audit-2026-12-14b",
+  "rationale": "2026-12-14 第二輪視覺審計（本輪抽未審計過的新鮮 ID：541/542/544/545/551/555/558/561 + 對照組 553）: transport 9/9, render 9/9, content 7/9=78%。meigen 4/5（551 FAIL F2 再確認）、lexica 非錨定 3/3 PASS（544/545/555）、553 對照組第 7 次 FAIL。blacklist +0, sources 不變, demotion trigger 未命中。545/561 本輪 PASS 為判讀變異（資產未變），維持佇列。pipeline stall 持續（最後部署 11-30）。",
+  "regeneration_queue": [
+    {
+      "id": "551",
+      "title": "Nike Lumina Futuristic Advertisement",
+      "reason": "3/10: palette, wardrobe, light trails and NIKE/LUMINA typography all off-spec (2026-12-14: 第 2 次確認 F2 — 輸出為通用時尚 CG，prism-shifting 光軌/LUMINA 排版等規格全數缺席)",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "542",
+      "title": "Luxury Glamour Portrait",
+      "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared (2026-12-14: file 指令機器確認仍為 800x1200，違規持續，視覺模型 PASS 不採信)",
+      "added": "2026-11-28"
+    },
+    {
+      "id": "561",
+      "title": "Vibrant Expressive Portrait",
+      "reason": "fidelity 7/10: expression reads neutral instead of 'wonder', background poster copy is AI gibberish (audit 2026-11-29)",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "545",
+      "title": "Vintage blue haze smokey bar room with kirby playing billiards",
+      "reason": "quality 7/10: neon-sign text garbled, cue-stick/limb junction unnatural (audit 2026-11-29)",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "557",
+      "title": "Awkward family holiday photo with Mario clearly uncomfortable in formal wear",
+      "reason": "fidelity 5/10: Princess Peach absent - confirmed in 3 of 4 probes (11-30, 12-08, 12-10; the 12-09 'Peach lands' reading was vision misread on the static asset) and background sign text is AI gibberish ('from Family from Family to Ours Yours'); Mario-crown oddity; probe variance on identical ETag asset documented (Q9 12-09 vs Q4 12-10) (2026-12-13: 第 4 次確認 — Peach 缺席 + 'Familly' 亂碼)",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "553",
+      "title": "Design an astronaut in Katsuhiro Otomo style flying in dark space.",
+      "reason": "style fidelity 2-3/10: renders as photoreal CG astronaut (no cel shading, no line art) instead of Otomo/Akira hand-drawn anime. Image quality itself 9/10 and renders fine, so this is a prompt/model routing problem - needs a style-anchor image or an anime-tuned model, not a new source (audit 2026-11-30, re-confirmed 2026-12-08 F2, 2026-12-09 F3, 2026-12-10 F1: 4th consecutive, still photoreal CG) (2026-12-13: 第 5 次確認 F2) (2026-12-14: 第 7 次確認 F2，仍為 photoreal CG + HUD 文字亂碼)",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "556",
+      "title": "A gritty late-night World Cup Final under flickering stadium floodlights. Ian McKellen as Gandalf from Lord of the Rings",
+      "reason": "fidelity 6/10: wizard-mid-volley subject lands (raw quality 9/10) but the requested 'gritty bootleg VHS / 2000s sports zine' aesthetic is completely absent (render is clean and polished), background ad-board text and jersey numbers are AI gibberish, lower legs/boots slightly elongated (audit 2026-12-08, re-confirmed 2026-12-09 F6, 2026-12-10 F3: aesthetic directive still ignored, ad-board gibberish persists) (2026-12-13: 判讀變異 — 本輪 F9 PASS 但 ETag 資產未變，維持佇列待 ≥3/4 一致性裁決)",
+      "added": "2026-12-08"
+    }
+  ],
+  "review_flags": {
+    "typography_heavy_prompts": {
+      "note": "Cards whose prompt demands exact brand wordmarks or dense poster/neon copy. Two distinct outcomes now proven: on meigen GPT-Image the copy lands (543 Starbucks poster: 'STAR', top pill, all four bottom-strip lines legible -> 10/10), on lexica/Aperture it garbles (545 neon sign, 557 'Familly'). Route lexica-sourced text-heavy prompts to a text-capable model or require manual visual sign-off before publishing.",
+      "evidence_ids": [
+        "543",
+        "545",
+        "551",
+        "557",
+        "561",
+        "556"
+      ]
+    },
+    "broken_legacy_images": {
+      "note": "11 live cards have dead upstream assets (141-149 Threads HTML, 41 Pexels 404, 498 Lexica 404) plus 2 picsum smoke tests (563, 564); all 13 are filtered from the gallery and fall back cleanly to ResilientImage's Preview Unavailable block on direct visits.",
+      "ids": [
+        "41",
+        "141",
+        "142",
+        "143",
+        "144",
+        "145",
+        "146",
+        "147",
+        "148",
+        "149",
+        "498"
+      ]
+    },
+    "hotlink_dependency": "Every <img> in PromptCard, ResilientImage, and leaderboard sets referrerPolicy='no-referrer' and falls back cleanly to local 480px WebP thumbnails in public/images/thumbs.",
+    "style_reference_mismatch": {
+      "note": "Short one-clause 'in <artist> style' prompts from lexica lose the style entirely: 553 asked for Katsuhiro Otomo and delivered a photoreal CG render (cel shading=no, line art=no, style fidelity 2/10) while still scoring 9/10 on raw image quality. Quality rubrics that only score 'is it pretty' will pass these, so style fidelity must be graded separately. Fix at import: reject bare 'in X style' prompts or expand them into concrete technique/linework descriptions. 2026-12-08: same root cause proven for aesthetic/genre directives - 556's 'gritty bootleg VHS / 2000s sports zine' constraint was ignored entirely on lexica while the subject matter landed. 2026-12-09: third consecutive confirmation - 553 re-scored F3 (photoreal CG again), 556 re-scored F6 (aesthetic directive still ignored); 'katsuhiro otomo' added to blacklisted_keywords as a discovery-stage stopgap for the bare-artist-clause pattern. 2026-12-10: fourth consecutive confirmation on the same cohort (553 F1 photoreal CG, 556 F3 aesthetic directive ignored); 557's Peach-absence also re-confirmed. lexica 0/9 fidelity streak on anchored prompts vs 12/12 meigen.",
+      "evidence_ids": [
+        "553",
+        "556"
+      ]
+    },
+    "lexica_source_watch": {
+      "note": "Set 2026-12-10, re-confirmed 2026-12-11. lexica.art stays in preferred_sources ONLY while its 12-07 pattern holds (non-anchored prompts pass). Measured streak: 0/12 content fidelity across 4 audits on style/aesthetic/typography-anchored lexica prompts (553, 556, 557) vs meigen.ai 15/15. DEMOTION TRIGGER: the next lexica-sourced card that fails fidelity on a non-anchored prompt demotes lexica from preferred_sources. Interim guardrails: bare-'in X style' prompts rejected at import (style_reference_mismatch), 'katsuhiro otomo' already in blacklisted_keywords.",
+      "evidence_ids": [
+        "553",
+        "556",
+        "557"
+      ],
+      "set": "2026-12-10T00:07:42.843610"
+    }
   }
- ],
- "review_flags": {
-  "typography_heavy_prompts": {
-   "note": "Cards whose prompt demands exact brand wordmarks or dense poster/neon copy. Two distinct outcomes now proven: on meigen GPT-Image the copy lands (543 Starbucks poster: 'STAR', top pill, all four bottom-strip lines legible -> 10/10), on lexica/Aperture it garbles (545 neon sign, 557 'Familly'). Route lexica-sourced text-heavy prompts to a text-capable model or require manual visual sign-off before publishing.",
-   "evidence_ids": [
-    "543",
-    "545",
-    "551",
-    "557",
-    "561",
-    "556"
-   ]
-  },
-  "broken_legacy_images": {
-   "note": "11 live cards have dead upstream assets (141-149 Threads HTML, 41 Pexels 404, 498 Lexica 404) plus 2 picsum smoke tests (563, 564); all 13 are filtered from the gallery and fall back cleanly to ResilientImage's Preview Unavailable block on direct visits.",
-   "ids": [
-    "41",
-    "141",
-    "142",
-    "143",
-    "144",
-    "145",
-    "146",
-    "147",
-    "148",
-    "149",
-    "498"
-   ]
-  },
-  "hotlink_dependency": "Every <img> in PromptCard, ResilientImage, and leaderboard sets referrerPolicy='no-referrer' and falls back cleanly to local 480px WebP thumbnails in public/images/thumbs.",
-  "style_reference_mismatch": {
-   "note": "Short one-clause 'in <artist> style' prompts from lexica lose the style entirely: 553 asked for Katsuhiro Otomo and delivered a photoreal CG render (cel shading=no, line art=no, style fidelity 2/10) while still scoring 9/10 on raw image quality. Quality rubrics that only score 'is it pretty' will pass these, so style fidelity must be graded separately. Fix at import: reject bare 'in X style' prompts or expand them into concrete technique/linework descriptions. 2026-12-08: same root cause proven for aesthetic/genre directives - 556's 'gritty bootleg VHS / 2000s sports zine' constraint was ignored entirely on lexica while the subject matter landed. 2026-12-09: third consecutive confirmation - 553 re-scored F3 (photoreal CG again), 556 re-scored F6 (aesthetic directive still ignored); 'katsuhiro otomo' added to blacklisted_keywords as a discovery-stage stopgap for the bare-artist-clause pattern. 2026-12-10: fourth consecutive confirmation on the same cohort (553 F1 photoreal CG, 556 F3 aesthetic directive ignored); 557's Peach-absence also re-confirmed. lexica 0/9 fidelity streak on anchored prompts vs 12/12 meigen.",
-   "evidence_ids": [
-    "553",
-    "556"
-   ]
-  },
-  "lexica_source_watch": {
-   "note": "Set 2026-12-10, re-confirmed 2026-12-11. lexica.art stays in preferred_sources ONLY while its 12-07 pattern holds (non-anchored prompts pass). Measured streak: 0/12 content fidelity across 4 audits on style/aesthetic/typography-anchored lexica prompts (553, 556, 557) vs meigen.ai 15/15. DEMOTION TRIGGER: the next lexica-sourced card that fails fidelity on a non-anchored prompt demotes lexica from preferred_sources. Interim guardrails: bare-'in X style' prompts rejected at import (style_reference_mismatch), 'katsuhiro otomo' already in blacklisted_keywords.",
-   "evidence_ids": [
-    "553",
-    "556",
-    "557"
-   ],
-   "set": "2026-12-10T00:07:42.843610"
-  }
- }
 }

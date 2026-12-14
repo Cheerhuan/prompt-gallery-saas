@@ -1,0 +1,84 @@
+{
+ "date": "2026-12-14",
+ "run": 2,
+ "sample": [
+  {
+   "id": "541",
+   "source": "meigen",
+   "q": 9,
+   "f": 10,
+   "verdict": "PASS"
+  },
+  {
+   "id": "542",
+   "source": "meigen",
+   "q": 9,
+   "f": 9,
+   "verdict": "PASS_BUT_CANVAS_VIOLATION_800x1200_vs_1200x1200"
+  },
+  {
+   "id": "544",
+   "source": "lexica",
+   "q": 9,
+   "f": 9,
+   "verdict": "PASS"
+  },
+  {
+   "id": "545",
+   "source": "lexica",
+   "q": 9,
+   "f": 10,
+   "verdict": "PASS_variance_vs_1129_flag"
+  },
+  {
+   "id": "551",
+   "source": "meigen",
+   "q": 8,
+   "f": 2,
+   "verdict": "FAIL"
+  },
+  {
+   "id": "553",
+   "source": "lexica",
+   "control": true,
+   "q": 8,
+   "f": 2,
+   "verdict": "FAIL"
+  },
+  {
+   "id": "555",
+   "source": "lexica",
+   "q": 9,
+   "f": 9,
+   "verdict": "PASS"
+  },
+  {
+   "id": "558",
+   "source": "meigen",
+   "q": 9,
+   "f": 10,
+   "verdict": "PASS"
+  },
+  {
+   "id": "561",
+   "source": "meigen",
+   "q": 9,
+   "f": 10,
+   "verdict": "PASS_variance_vs_1129_flag"
+  }
+ ],
+ "metrics": {
+  "transport": "9/9",
+  "render": "9/9",
+  "content": "7/9 (78%)"
+ },
+ "actions": [
+  "blacklist +0",
+  "sources unchanged",
+  "regen-queue confirmations: 551(2nd), 553(7th), 542(canvas machine-verified)"
+ ],
+ "open_findings": [
+  "pipeline stall day 14 — 無新卡片部署",
+  "545/561 判讀變異 vs 11-29 旗標，資產未變"
+ ]
+}
