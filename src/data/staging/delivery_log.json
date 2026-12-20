@@ -1,189 +1,314 @@
 [
- {
-  "timestamp": "2026-08-17T14:50:38.343007",
-  "count": 2,
-  "ids": [
-   "563",
-   "564"
-  ],
-  "status": "success"
- },
- {
-  "timestamp": "2026-11-30T14:50:38.343007",
-  "count": 7,
-  "ids": [
-   "540",
-   "543",
-   "553",
-   "556",
-   "557",
-   "560",
-   "562"
-  ],
-  "status": "success"
- },
- {
-  "timestamp": "2026-12-06T00:00:00.000000",
-  "count": 7,
-  "ids": [
-   "560",
-   "553",
-   "543",
-   "540",
-   "557",
-   "556",
-   "562"
-  ],
-  "status": "success"
- },
- {
-  "timestamp": "2026-12-07T00:20:00.000000",
-  "type": "visual-audit",
-  "count": 8,
-  "ids": [
-   "546",
-   "547",
-   "548",
-   "549",
-   "550",
-   "552",
-   "554",
-   "559"
-  ],
-  "status": "success",
-  "pass_rate": "100%",
-  "action": "preferred_sources += lexica.art"
- },
- {
-  "timestamp": "2026-12-08T00:05:00.000000",
-  "type": "visual-audit",
-  "count": 7,
-  "ids": [
-   "540",
-   "543",
-   "553",
-   "556",
-   "557",
-   "560",
-   "562"
-  ],
-  "status": "success",
-  "pass_rate": "render 100% (7/7), content fidelity 57% (4/7)",
-  "action": "regeneration_queue += 556; lexica style-routing caveat extended; no blacklist changes"
- },
- {
-  "timestamp": "2026-12-09T00:23:59.000000",
-  "type": "visual-audit",
-  "count": 6,
-  "ids": [
-   "543",
-   "553",
-   "556",
-   "557",
-   "560",
-   "562"
-  ],
-  "status": "success",
-  "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
-  "action": "blacklisted_keywords += 'katsuhiro otomo' (553 3x-confirmed style failure); style_reference_mismatch flag updated; sources & regeneration_queue unchanged"
- },
- {
-  "timestamp": "2026-12-10T00:07:42.843610",
-  "type": "visual-audit",
-  "count": 6,
-  "ids": [
-   "540",
-   "543",
-   "553",
-   "556",
-   "557",
-   "562"
-  ],
-  "status": "success",
-  "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
-  "action": "no blacklist changes; lexica demotion trigger recorded (0/9 fidelity streak on anchored prompts, 12/12 meigen); regen-queue re-confirm dates updated; pipeline stall flagged (no new cards since 11-30)"
- },
- {
-  "timestamp": "2026-12-11T00:00:00.000000",
-  "type": "visual-audit",
-  "count": 5,
-  "ids": [
-   "540",
-   "543",
-   "553",
-   "556",
-   "560"
-  ],
-  "status": "success",
-  "pass_rate": "render 100% (5/5 pages 200, img mount exact assets, Full Prompt/Anatomy intact), content fidelity 60% (3/5: meigen 3/3 PASS - 540 9/10 archival plate, 543 10/10 all copy legible, 560 9.5/10 minor wardrobe deviation; lexica 0/2 - 553 F2 5th consecutive photoreal-CG Otomo failure + HUD gibberish, 556 F5 4th consecutive VHS-aesthetic-absent failure + ad-board gibberish)",
-  "action": "no blacklist/config changes (demotion trigger not met: both lexica failures are anchored prompts, trigger requires a non-anchored lexica failure); lexica anchored-fidelity streak now 0/12 across 4 audits; regen-queue unchanged"
- },
- {
-  "timestamp": "2026-12-12T00:09:00.000000",
-  "type": "visual-audit",
-  "count": 6,
-  "ids": [
-   "543",
-   "553",
-   "556",
-   "557",
-   "560",
-   "562"
-  ],
-  "status": "partial",
-  "pass_rate": "transport 100% (6/6 pages 200 after 301 redirect, all upstream img assets 200 image/jpeg, img tags mount exact assets, prompt blocks present), visual probe DEFERRED - vision backend 503 (content safety screening unavailable) across 4 retries over 5+ min",
-  "action": "no blacklist/config changes (zero new fidelity evidence possible this run); local probes cached at /tmp/audit/card_{543,553,556,557,560,562}.jpg for re-run; pipeline stall persists (no new cards since 11-30)"
- },
- {
-  "timestamp": "2026-12-13T00:30:00.000000",
-  "type": "visual-audit",
-  "count": 6,
-  "ids": [
-   "543",
-   "553",
-   "556",
-   "557",
-   "560",
-   "562"
-  ],
-  "status": "success",
-  "pass_rate": "transport 6/6, render 6/6, content 4/6 (67%; 556 PASS 為判讀變異，保守視角 3/6=50%)",
-  "action": "blacklist +0 (otomo 已入列並再確認；mario 不封鎖理由記錄於 audit), sources unchanged, regeneration_queue reasons re-confirmed; pipeline stall day 13"
- },
- {
-  "timestamp": "2026-12-14T00:30:00.000000",
-  "type": "visual-audit",
-  "count": 7,
-  "ids": [
-   "546",
-   "548",
-   "550",
-   "552",
-   "554",
-   "559",
-   "553"
-  ],
-  "status": "success",
-  "pass_rate": "transport 7/7, render 7/7, content 6/7 (86%; 553 為刻意抽入的對照組，lexica 非錨定 4/4 全 PASS)",
-  "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 全數通過）; 553 Otomo 第 6 次確認; pipeline stall 持續"
- },
- {
-  "timestamp": "2026-12-14T14:30:00.000000",
-  "type": "visual-audit",
-  "count": 9,
-  "ids": [
-   "541",
-   "542",
-   "544",
-   "545",
-   "551",
-   "553",
-   "555",
-   "558",
-   "561"
-  ],
-  "status": "success",
-  "pass_rate": "transport 9/9, render 9/9, content 7/9 (78%; 對照組 553 刻意抽入, 新鮮卡 7/8)",
-  "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 3/3 PASS）; 551 F2 第2次確認, 553 第7次確認, 542 canvas 違規機器再確認; probes cached /tmp/audit/card_*.img; pipeline stall day 14"
- }
+  {
+    "timestamp": "2026-08-17T14:50:38.343007",
+    "count": 2,
+    "ids": [
+      "563",
+      "564"
+    ],
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-11-30T14:50:38.343007",
+    "count": 7,
+    "ids": [
+      "540",
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562"
+    ],
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-12-06T00:00:00.000000",
+    "count": 7,
+    "ids": [
+      "560",
+      "553",
+      "543",
+      "540",
+      "557",
+      "556",
+      "562"
+    ],
+    "status": "success"
+  },
+  {
+    "timestamp": "2026-12-07T00:20:00.000000",
+    "type": "visual-audit",
+    "count": 8,
+    "ids": [
+      "546",
+      "547",
+      "548",
+      "549",
+      "550",
+      "552",
+      "554",
+      "559"
+    ],
+    "status": "success",
+    "pass_rate": "100%",
+    "action": "preferred_sources += lexica.art"
+  },
+  {
+    "timestamp": "2026-12-08T00:05:00.000000",
+    "type": "visual-audit",
+    "count": 7,
+    "ids": [
+      "540",
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562"
+    ],
+    "status": "success",
+    "pass_rate": "render 100% (7/7), content fidelity 57% (4/7)",
+    "action": "regeneration_queue += 556; lexica style-routing caveat extended; no blacklist changes"
+  },
+  {
+    "timestamp": "2026-12-09T00:23:59.000000",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562"
+    ],
+    "status": "success",
+    "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
+    "action": "blacklisted_keywords += 'katsuhiro otomo' (553 3x-confirmed style failure); style_reference_mismatch flag updated; sources & regeneration_queue unchanged"
+  },
+  {
+    "timestamp": "2026-12-10T00:07:42.843610",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "540",
+      "543",
+      "553",
+      "556",
+      "557",
+      "562"
+    ],
+    "status": "success",
+    "pass_rate": "render 100% (6/6), content fidelity 50% (3/6: meigen 3/3 PASS, lexica 0/3)",
+    "action": "no blacklist changes; lexica demotion trigger recorded (0/9 fidelity streak on anchored prompts, 12/12 meigen); regen-queue re-confirm dates updated; pipeline stall flagged (no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-11T00:00:00.000000",
+    "type": "visual-audit",
+    "count": 5,
+    "ids": [
+      "540",
+      "543",
+      "553",
+      "556",
+      "560"
+    ],
+    "status": "success",
+    "pass_rate": "render 100% (5/5 pages 200, img mount exact assets, Full Prompt/Anatomy intact), content fidelity 60% (3/5: meigen 3/3 PASS - 540 9/10 archival plate, 543 10/10 all copy legible, 560 9.5/10 minor wardrobe deviation; lexica 0/2 - 553 F2 5th consecutive photoreal-CG Otomo failure + HUD gibberish, 556 F5 4th consecutive VHS-aesthetic-absent failure + ad-board gibberish)",
+    "action": "no blacklist/config changes (demotion trigger not met: both lexica failures are anchored prompts, trigger requires a non-anchored lexica failure); lexica anchored-fidelity streak now 0/12 across 4 audits; regen-queue unchanged"
+  },
+  {
+    "timestamp": "2026-12-12T00:09:00.000000",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (6/6 pages 200 after 301 redirect, all upstream img assets 200 image/jpeg, img tags mount exact assets, prompt blocks present), visual probe DEFERRED - vision backend 503 (content safety screening unavailable) across 4 retries over 5+ min",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); local probes cached at /tmp/audit/card_{543,553,556,557,560,562}.jpg for re-run; pipeline stall persists (no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-13T00:30:00.000000",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562"
+    ],
+    "status": "success",
+    "pass_rate": "transport 6/6, render 6/6, content 4/6 (67%; 556 PASS 為判讀變異，保守視角 3/6=50%)",
+    "action": "blacklist +0 (otomo 已入列並再確認；mario 不封鎖理由記錄於 audit), sources unchanged, regeneration_queue reasons re-confirmed; pipeline stall day 13"
+  },
+  {
+    "timestamp": "2026-12-14T00:30:00.000000",
+    "type": "visual-audit",
+    "count": 7,
+    "ids": [
+      "546",
+      "548",
+      "550",
+      "552",
+      "554",
+      "559",
+      "553"
+    ],
+    "status": "success",
+    "pass_rate": "transport 7/7, render 7/7, content 6/7 (86%; 553 為刻意抽入的對照組，lexica 非錨定 4/4 全 PASS)",
+    "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 全數通過）; 553 Otomo 第 6 次確認; pipeline stall 持續"
+  },
+  {
+    "timestamp": "2026-12-14T14:30:00.000000",
+    "type": "visual-audit",
+    "count": 9,
+    "ids": [
+      "541",
+      "542",
+      "544",
+      "545",
+      "551",
+      "553",
+      "555",
+      "558",
+      "561"
+    ],
+    "status": "success",
+    "pass_rate": "transport 9/9, render 9/9, content 7/9 (78%; 對照組 553 刻意抽入, 新鮮卡 7/8)",
+    "action": "blacklist +0 / sources 不變 / demotion trigger 未命中（非錨定 lexica 3/3 PASS）; 551 F2 第2次確認, 553 第7次確認, 542 canvas 違規機器再確認; probes cached /tmp/audit/card_*.img; pipeline stall day 14"
+  },
+  {
+    "timestamp": "2026-12-15T00:00:00.000000",
+    "type": "visual-audit",
+    "count": 5,
+    "ids": [
+      "542",
+      "547",
+      "549",
+      "556",
+      "561"
+    ],
+    "status": "success",
+    "pass_rate": "transport 5/5, render 5/5, content 3/5 (60%; 新鮮卡 2/2 PASS, 佇列對照 1/3)",
+    "action": "blacklist +0 / sources 不變 / demotion trigger 未命中; 556 第5次確認, 542 canvas 違規第3次機器確認, 561 首次 full PASS 維持佇列觀察; pipeline stall day 15"
+  },
+  {
+    "timestamp": "2026-12-16T00:30:00.000000",
+    "type": "visual-audit",
+    "count": 8,
+    "ids": [
+      "505",
+      "529",
+      "514",
+      "536",
+      "534",
+      "542",
+      "556",
+      "561"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (8/8 pages 200 after -L, 8/8 upstream images 200 image/jpeg 168KB-912KB); visual probe DEFERRED - NVIDIA VL backend hangs >300s on image payloads (5th failure mode; DeepSeek 402 dry); sample rotated to never-audited legacy IDs 501-539 (505/529/514/536/534) + 3 queue controls",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); 542 canvas violation 4th machine confirmation 800x1200 vs 1200x1200 declared (sips); thumbs missing = known 13 legacy/smoke only, unchanged; probes cached /tmp/audit/1216/card_*.img + small_*.jpg for re-run; pipeline stall day 16 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-17T00:15:00.000000",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "505",
+      "514",
+      "529",
+      "534",
+      "536",
+      "542"
+    ],
+    "status": "success",
+    "pass_rate": "transport 6/6 (pages 200), render 6/6, content 6/6 (100%) - legacy cohort 501-539 首次完成視覺探測（補完 12-16 延期項）: 505 9/10 PASS, 514 8.5/10 PASS, 529 8.5/10 PASS, 534 8.5/10 PASS, 536 7/10 邊際 PASS (Pikachu 爪部融合輕微瑕疵), 542 9/10 視覺 PASS (canvas 違規仍成立，維持佇列)",
+    "action": "blacklist +0 / sources 不變 / demotion trigger 未命中; vision backend 已恢復 (NVIDIA VL hang 解除); 542 canvas 違規 800x1200 機器確認不變; pipeline stall day 17 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-18T00:10:00.000000",
+    "type": "visual-audit",
+    "count": 6,
+    "ids": [
+      "510",
+      "517",
+      "526",
+      "530",
+      "538",
+      "562"
+    ],
+    "status": "success",
+    "pass_rate": "transport 6/6 (pages 200, upstream images 200 image/jpeg), render 6/6, content 6/6 (100%; 526 邊際 7/10 — 構圖/風格 PASS 但 CAST 名單 AI 亂碼)",
+    "action": "blacklist +0 / sources 不變 / demotion trigger 未命中; typography_heavy_prompts evidence_ids += 526 (lexica typography 亂碼第 6 例); config updated_at/rationale refreshed; pipeline stall day 18"
+  },
+  {
+    "timestamp": "2026-12-19T00:20:00.000000",
+    "type": "visual-audit",
+    "count": 10,
+    "ids": [
+      "501",
+      "506",
+      "511",
+      "518",
+      "522",
+      "531",
+      "535",
+      "539",
+      "556",
+      "557"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (10/10 pages 200 after -L, 10/10 upstream img 200 image/jpeg 89KB-805KB); visual probe DEFERRED - vision backend 503 content-safety unavailable (6th failure mode occurrence; 4 attempts over ~10min)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); sample rotated to never-audited legacy IDs (501/506/511/518/522/531/535/539) + 2 queue controls (556/557); NEW FINDING: id 518 duplicates id 553 (same Otomo prompt, different lexica UUID) - duplicate-content issue flagged, no blacklist action needed ('katsuhiro otomo' already keyword-blacklisted); probes cached /tmp/audit/1219/{img_*.img,small_*.jpg,page_*.html} for re-run; pipeline stall day 19 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-20T00:15:00.000000",
+    "type": "visual-audit",
+    "count": 10,
+    "ids": [
+      "501",
+      "506",
+      "511",
+      "518",
+      "522",
+      "531",
+      "535",
+      "539",
+      "556",
+      "557"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (10/10 pages 200 after -L, re-verified this run); visual probe DEFERRED - vision backend 503 content-safety unavailable (7th occurrence; 4 attempts over ~10min with 30s/90s/180s/300s backoff)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); re-run of 12-19 deferred sample (cached probes /tmp/audit/1219/ still valid, transport re-confirmed); duplicate-content finding (518 ~ 553) unchanged, 'katsuhiro otomo' already keyword-blacklisted; pipeline stall day 20 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-21T00:15:00.000000",
+    "type": "visual-audit",
+    "count": 10,
+    "ids": [
+      "501",
+      "506",
+      "511",
+      "518",
+      "522",
+      "531",
+      "535",
+      "539",
+      "556",
+      "557"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (10/10 pages 200 after -L, re-verified this run with fresh probes /tmp/audit/1221/); render 100% (10/10 img tags mount exact assets, og:image present, Full Prompt + Anatomy blocks intact, no Preview-Unavailable fallback); upstream assets 10/10 via GET (lexica HEAD 405 = known, GET 200 image/jpeg, byte sizes identical to 12-19 cache => content-addressed unchanged); visual probe DEFERRED - vision backend 503 content-safety unavailable (8th occurrence; 3 attempts incl. 120s backoff)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); 3rd consecutive re-run of 12-19 deferred sample, cached probes /tmp/audit/1219/ still valid; duplicate-content finding (518 ~ 553, 'katsuhiro otomo' already blacklisted) unchanged; pipeline stall day 21 (max id 564, no new cards since 11-30)"
+  }
 ]
