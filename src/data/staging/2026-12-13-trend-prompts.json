@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-13",
+  "trend_sources": [
+    "https://civitai.com/articles/30487/guide-to-the-general-ai-scene-in-2026",
+    "https://lovino.ai/blog/state-of-ai-image-generation-2026",
+    "https://www.photogptai.com/blog/ai-photo-trends-2026"
+  ],
+  "trends": [
+    "Candid Photo-Dump Realism (2026 主流：多感官擬真、camera-roll 隨拍感)",
+    "Retro Analog Revival (1970s film / Y2K flash digicam 熱門修復風)",
+    "Industrial Precision Core (品牌既有 工業級精準 路線延續)"
+  ],
+  "proposals": [
+    {
+      "id": "20261213-analog-01",
+      "title": "Retro Analog Revival: 1970s Film Observatory Technician",
+      "prompt": "1970s Kodak Ektachrome film photograph, an observatory technician calibrating a brass telescope in a red-lit dome, warm halation on highlights, soft directional key light through a narrow dome slit, heavy film grain and slightly shifted color, dust motes in volumetric beam, period-accurate wool uniform texture, 35mm lens, shallow depth of field, authentic analog imperfection",
+      "negative_prompt": "digital clarity, HDR, oversharpened, modern clothing, neon, text, watermark, deformed hands, airbrushed skin",
+      "visual_expectation": "70 年代正片質感的天文台工作場景，暖色光暈+紅光穹頂對比，召喚懷舊類比風潮",
+      "suggested_ratio": "3:2",
+      "status": "staging"
+    },
+    {
+      "id": "20261213-photo-02",
+      "title": "Candid Photo-Dump Realism: Rooftop Drone Dock Morning",
+      "prompt": "Candid camera-roll photo, a courier loading a delivery drone on a rooftop dock at sunrise, unposed mid-action framing, harsh morning sunlight with hard shadows on concrete, natural skin tones, subtle phone-camera grain and slight lens distortion, mundane urban details (AC units, cables, pigeons), documentary authenticity, highly detailed",
+      "negative_prompt": "cinematic color grade, studio lighting, posed model, glossy, HDR, text, watermark, sterile composition, deformed hands",
+      "visual_expectation": "擬真手機隨拍質感的城市屋頂無人機物流場景，對應 2026 casual candid 主流趨勢",
+      "suggested_ratio": "1:1",
+      "status": "staging"
+    },
+    {
+      "id": "20261213-industrial-03",
+      "title": "Industrial Precision Core: Magnetic Liquid Chronometer",
+      "prompt": "Industrial-grade product photography, a ferrofluid chronometer with black magnetic liquid forming precise geometric spikes inside a machined titanium case, single hard rim light with cool blue fill, macro lens revealing CNC tool marks and sapphire crystal reflections, matte-to-gloss material contrast, dark graphite seamless background, ultra-detailed micro-texture, commercial catalog precision, 8k",
+      "negative_prompt": "organic mess, blur, plastic look, oversaturated, warm tones, cluttered background, text, watermark, fingerprint smudges, deformed geometry",
+      "visual_expectation": "鐵磁流體計時器的微距工業攝影，硬輪廓光+CNC 機痕細節，鞏固品牌 工業級精準 核心卡片線",
+      "suggested_ratio": "4:5",
+      "status": "staging"
+    }
+  ]
+}

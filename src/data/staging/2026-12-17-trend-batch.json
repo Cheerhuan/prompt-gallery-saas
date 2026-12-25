@@ -1,0 +1,32 @@
+{
+  "batch_date": "2026-12-17",
+  "trend_direction": ["Bio-Organic / Organic Architecture", "Tactile Hyper-Realism (Anti-AI-Slop)", "Surreal Experimentalism"],
+  "source": "LTX Studio AI Image Trends 2026, Lovino State of AI Image Gen 2026, Visme AI Design Trends",
+  "prompts": [
+    {
+      "id": "20261217-001",
+      "style": "Bio-Organic Architecture",
+      "prompt": "Abandoned brutalist concrete atrium reclaimed by nature, giant monstera and fern roots breaking through raw concrete walls, moss-covered brutalist pillars, volumetric god rays through broken skylight, 85mm lens, f/2.8 shallow depth of field, cinematic warm-neutral color grade, subtle film grain, 8K detail",
+      "negative_prompt": "cartoon, illustration, oversaturated, plastic textures, people, text, watermark, blurry, lowres, artificial CGI look",
+      "visual_expectation": "植物侵蝕清水混凝土的空間攝影感，光影層次豐富，適合作為 'Bio-Industrial' 系列旗艦卡",
+      "suggested_tags": ["architecture", "nature", "cinematic", "brutalism"]
+    },
+    {
+      "id": "20261217-002",
+      "style": "Tactile Hyper-Realism",
+      "prompt": "Extreme macro product shot of a hand-knitted wool sneaker prototype, visible fibers and loose threads, matte clay-dipped sole, soft north-window diffused light, single warm accent, neutral linen backdrop, 100mm macro lens, f/5.6, tactile imperfection, editorial still-life composition",
+      "negative_prompt": "glossy plastic, CGI render feel, symmetrical perfection, neon colors, text, logo, watermark, oversharpened",
+      "visual_expectation": "'不完美觸感' 靜物攝影——2026 反 AI 味主流，商業產品視覺高轉化題材",
+      "suggested_tags": ["product", "macro", "texture", "editorial"]
+    },
+    {
+      "id": "20261217-003",
+      "style": "Surreal Experimentalism",
+      "prompt": "A photorealistic koi fish swimming through mid-air above a marble kitchen table, water trailing behind it frozen mid-splash, morning sunlight through venetian blinds casting striped shadows, 35mm lens, natural color grade, grounded domestic setting, hyper-detailed scales",
+      "negative_prompt": "fantasy background, purple sky, cartoon, 3D render, low detail, text, watermark, distorted anatomy",
+      "visual_expectation": "日常場景中的超現實瞬間——scroll-stopping 社群向高互動卡片",
+      "suggested_tags": ["surreal", "photorealistic", "animal", "conceptual"]
+    }
+  ],
+  "next_step": "Run prompt-gallery-industrial-addition workflow for physical deployment"
+}

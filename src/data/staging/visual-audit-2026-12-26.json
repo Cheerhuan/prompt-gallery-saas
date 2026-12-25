@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-26",
+  "sample": [
+    "502",
+    "508",
+    "515",
+    "523",
+    "530",
+    "537",
+    "553",
+    "556"
+  ],
+  "transport": "8/8",
+  "render": "8/8",
+  "visual_probe": "DEFERRED (503 x11)",
+  "blacklist_changes": 0,
+  "cache": "/tmp/audit/1226/"
+}

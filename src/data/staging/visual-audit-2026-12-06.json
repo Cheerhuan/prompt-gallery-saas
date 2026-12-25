@@ -1,0 +1,73 @@
+{
+  "audit_date": "2026-12-06",
+  "sampled_ids": [
+    "560",
+    "553",
+    "543",
+    "540",
+    "557",
+    "556",
+    "562"
+  ],
+  "total_sampled": 7,
+  "pass_count": 5,
+  "warn_count": 2,
+  "fail_count": 0,
+  "pass_rate": 71,
+  "results": [
+    {
+      "id": "560",
+      "status": "OK",
+      "quality": "9/10",
+      "fidelity": "High",
+      "verdict": "PASS"
+    },
+    {
+      "id": "553",
+      "status": "OK",
+      "quality": "9/10",
+      "fidelity": "Very Low (style mismatch)",
+      "verdict": "WARN"
+    },
+    {
+      "id": "543",
+      "status": "OK",
+      "quality": "8/10",
+      "fidelity": "High",
+      "verdict": "PASS"
+    },
+    {
+      "id": "540",
+      "status": "OK",
+      "quality": "9/10",
+      "fidelity": "High",
+      "verdict": "PASS"
+    },
+    {
+      "id": "557",
+      "status": "OK",
+      "quality": "8/10",
+      "fidelity": "Moderate (text gibberish)",
+      "verdict": "WARN"
+    },
+    {
+      "id": "556",
+      "status": "OK",
+      "quality": "8/10",
+      "fidelity": "High",
+      "verdict": "PASS"
+    },
+    {
+      "id": "562",
+      "status": "OK",
+      "quality": "8.5/10",
+      "fidelity": "High",
+      "verdict": "PASS"
+    }
+  ],
+  "config_changes": {
+    "blacklisted_sources_added": [],
+    "blacklisted_keywords_added": [],
+    "preferred_sources_added": []
+  }
+}

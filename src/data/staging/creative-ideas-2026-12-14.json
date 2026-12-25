@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-14T05:00:00+08:00",
+  "source": "creative-engine cron (AI 內容策展專家)",
+  "trend_signals": [
+    "Tech-Organic Fusion (機械動植物融合) — Medium: Aesthetics in the AI era 2026",
+    "Y3K Hyperfuturism / Cyber Maximalism — 水晶+鉻金屬+虹彩霓虹",
+    "Technical Mono / Code Brutalism — 等寬字體、單色、功能性網格",
+    "Dreamy & Eerie Softness — 廢棄商場霓虹、雲霧背景懸浮物",
+    "CivitAI 2026 生態: Krea 2 / Qwen Image 2512 / MOSS 為主流模型"
+  ],
+  "proposals": [
+    {
+      "id": "ci-2026-12-14-01",
+      "style": "Tech-Organic Fusion",
+      "title": "蘚苔電路 — 機械花園",
+      "core_subject": "a translucent chrome mechanical orchid blooming from a cracked server motherboard, moss and filament roots fusing circuit traces with living tissue",
+      "style_description": "tech-organic fusion style, hyper-detailed macro photography, botanical precision meets industrial engineering, shallow depth of field",
+      "lighting_material": "soft volumetric greenhouse light from upper left, iridescent dew on chrome petals, subsurface scattering in moss, brushed-aluminium and wet-organic material contrast, 8k, color palette: jade green + cold silver + one amber accent",
+      "negative_prompt": "blurry, plastic look, oversaturated, cartoon, watermark, extra petals, deformed geometry, harsh flash lighting, text",
+      "visual_expectation": "冷調鉻金屬蘭花從電路板上綻放，苔蘚根鬚纏繞線路 — 溫潤有機感中和機械冷感，契合 2026 tech-natural 主流敘事",
+      "suggested_model": "Krea 2 / Qwen Image 2512",
+      "image_brief": "特寫微距構圖，主體置於右三分線，背景為虛化深灰金屬面板"
+    },
+    {
+      "id": "ci-2026-12-14-02",
+      "style": "Y3K Hyperfuturism",
+      "title": "Y3K 水晶都會 — 懸浮座艙",
+      "core_subject": "a hovering holographic observation pod above a Y3K alien megacity, crystalline towers and liquid-chrome infrastructure dissolving into iridescent fog",
+      "style_description": "Y3K hyperfuturism, cyber-maximalism, avant-garde sci-fi concept art, FVCKRENDER-inspired opulent crystal-and-chrome palette",
+      "lighting_material": "dual-tone neon rim light (cyan + magenta), glossy black glass reflections, holographic hologram glow, volumetric haze, cinematic anamorphic lens flare, ultra-detailed 8k render",
+      "negative_prompt": "low detail, muddy colors, 20th century architecture, human faces, jpeg artifacts, flat lighting, watermark, text",
+      "visual_expectation " : "超未來異星巨型城市上空的懸浮艙，水晶塔與虹彩霧氣交織 — 高收藏欲的 poster 類視覺錨點",
+      "suggested_model": "Krea 2 / MidJourney v7",
+      "image_brief": "廣角仰視構圖，中央懸浮艙為視覺焦點，天際線層次縱深 3 層以上"
+    },
+    {
+      "id": "ci-2026-12-14-03",
+      "style": "Dreamy & Eerie Softness + Technical Mono",
+      "title": "廢棄商場的幽靈商品攝影",
+      "core_subject": "a single levitating vintage perfume bottle floating in an abandoned shopping mall corridor, surrounded by soft drifting fog and faint holographic price tags",
+      "style_description": "dreamy eerie softness, surreal product photography, brutalist monospace annotation overlay aesthetic, editorial fashion-lookbook mood",
+      "lighting_material": "muted neon signage glow filtering through fog, soft diffused top light, frosted glass and oxidized chrome materials, film grain, muted pastel palette with one saturated neon accent, medium format camera look",
+      "negative_prompt": "cluttered scene, people, bright daylight, sharp commercial studio look, cartoonish, oversharpened, watermark, distorted bottle shape",
+      "visual_expectation": "廢墟空間中的超現實懸浮商品 — 兼具 product/ad-creative 分類價值與 2026『不安的柔軟感』潮流",
+      "suggested_model": "Krea 2 / Flux 1.1 Pro",
+      "image_brief": "中央對稱構圖，瓶子懸浮於畫面中心，地面倒影與霧氣營造失重感"
+    }
+  ],
+  "next_step": "建議執行 prompt-gallery-industrial-addition 進行物理部署（生圖 → 審核 → prompts.json 累加寫入 → build → deploy）"
+}

@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-26",
+  "source": "cron: prompt-curation",
+  "trends": ["Tech-Organic Fusion", "Surveillance / CCTV Dystopia", "Y3K Hyperfuturism"],
+  "proposals": [
+    {
+      "id": "bio-organic-mechanical-flora",
+      "style": "Tech-Organic Fusion",
+      "prompt": "A translucent biomechanical orchid growing from a brushed-titanium circuit substrate, veins of fiber-optic filament pulsing with teal bioluminescence, petals of semi-flexible e-ink membrane, macro photography, shallow depth of field, 85mm lens, volumetric mist, studio rim lighting with soft cyan fill, materials: medical-grade polymer, anodized aluminum, iridescent dew",
+      "negative_prompt": "cartoon, illustration, oversaturated, plastic toy look, flat lighting, watermark, text, deformed petals, blurry background clutter",
+      "visual_expectation": "工業實驗室中的半透明機械蘭花特寫，青色光纖脈絡在鈦金屬基板上發光，近似 FVCKRENDER 式 crystal-and-chrome 質感"
+    },
+    {
+      "id": "cctv-surveillance-dystopia",
+      "style": "Surveillance Aesthetic",
+      "prompt": "CCTV security camera still frame of an empty rainy metro platform at 3AM, high-contrast monochrome with slight green tint, pixelated compression artifacts, desaturated, timestamp overlay '03:12:44', wide-angle lens distortion, motion blur of a single figure at frame edge, gritty analog noise, VHS scan lines",
+      "negative_prompt": "clean sharp photography, vibrant colors, modern UI elements, beautiful lighting, symmetrical composition, text watermark other than timestamp",
+      "visual_expectation": "高對比黑白監視器畫面：雨夜空月台、單一模糊人影、壓縮噪點與時間戳，反烏托邦敘事感"
+    },
+    {
+      "id": "y3k-hyperfuturism-chrome",
+      "style": "Y3K Hyperfuturism",
+      "prompt": "Y3K hyperfuturistic couture helmet, glossy black chrome with iridescent holographic panels, LED-lit translucent visor, alien typography etched on the side, floating in a sterile white void with subtle gradient, octane render, 8k, caustic reflections, soft global illumination, materials: liquid mercury chrome, frosted acrylic, polished obsidian",
+      "negative_prompt": "retro Y2K bubble gum aesthetic, cartoon, low poly, matte plastic, cluttered background, realistic portrait, human face visible, jpeg artifacts",
+      "visual_expectation": "液態鉻與全息面板構成的未來頭盔懸浮於純白空間，Octane 級反射與 caustics，呼應 Mugler tech-couture 語彙"
+    }
+  ]
+}

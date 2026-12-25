@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-12",
+  "trend_sources": [
+    "https://james-palm.medium.com/midjourney-trending-styles-prompts-2026-f8218a6f59ba",
+    "https://midlibrary.io/"
+  ],
+  "trends": ["Cinematic Hyperrealism", "Sundial Chromapunk (SREF trend)", "Analog UGC Documentary"],
+  "proposals": [
+    {
+      "id": "20261212-cine-01",
+      "title": "Cinematic Hyperrealism: Lunar Rail Maintenance",
+      "prompt": "Cinematic hyperrealism, a lone engineer in a white exosuit welding a rail joint on a lunar maglev track, Earth rising on the horizon, anamorphic 65mm lens, hard key light from the sun with cold teal fill from Earthlight, sparks with volumetric scatter, fine regolith dust on visor, Roger Deakins-style restrained color grade, ultra-detailed fabric and metal micro-texture, 8k",
+      "negative_prompt": "cartoon, oversaturated, plastic skin, lens dirt, watermark, text, low contrast, extra limbs, deformed hands",
+      "visual_expectation": "電影級寫實的月球維修場景，冷暖雙色光對比 + 懸浮火花，傳達工業級精準氛圍",
+      "suggested_ratio": "21:9",
+      "status": "staging"
+    },
+    {
+      "id": "20261212-chroma-02",
+      "title": "Chromapunk: Solar-Synced Chronograph Tower",
+      "prompt": "Chromapunk style, a monumental brass and stained-glass chronograph tower driven by a giant sundial gear, saturated magenta-amber-cyan prismatic palette, hard geometric shadows at golden hour, iridescent enamel patina on metal, sunbeams refracting through glass cogs into rainbow caustics, symmetrical low-angle hero shot, ultra-detailed, 8k",
+      "negative_prompt": "muted colors, foggy, flat lighting, photorealistic dullness, text, watermark, blurry, cluttered background",
+      "visual_expectation": "高飽和稜鏡色的日晷齒輪塔，彩虹焦散與硬幾何陰影，適合 Sundial Chromapunk 熱門 SREF 風格卡",
+      "suggested_ratio": "4:5",
+      "status": "staging"
+    },
+    {
+      "id": "20261212-ugc-03",
+      "title": "Analog UGC Documentary: Night Market Fry Cook",
+      "prompt": "Candid UGC documentary photo shot on a worn point-and-shoot, a night market fry cook mid-toss with wok fire flare, on-camera flash with harsh falloff, ISO 1600 grain, slight motion blur on hands, saturated sodium-vapor and neon signage bokeh, greasy stainless steel cart reflections, imperfect framing, authentic street atmosphere, highly detailed",
+      "negative_prompt": "studio lighting, cinematic grade, airbrushed skin, HDR look, text, watermark, sterile composition, deformed hands",
+      "visual_expectation": "仿底片隨拍質感的夜市炒食场景，直閃+噪點+動態模糊的擬真 UGC 風格，對比工業系卡片形成差異化",
+      "suggested_ratio": "1:1",
+      "status": "staging"
+    }
+  ]
+}

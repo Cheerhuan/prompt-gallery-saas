@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-15",
+  "source": "cron: AI 內容策展專家 (trend sourcing + creative synthesis)",
+  "trend_direction": [
+    "Cyber-Industrial (dystopian industrial textures, desaturated tones)",
+    "Hyper-Minimalism / Futuristic minimalism (clean surfaces, high-tech calm)",
+    "Bio-Organic x Mecha hybrid (organic-mechanical fusion, trending on CivitAI)"
+  ],
+  "proposals": [
+    {
+      "id": "2026-12-15-p1",
+      "style": "Cyber-Industrial",
+      "prompt": "Massive derelict turbine hall of an abandoned power plant, [核心主體: rusted industrial turbine with exposed copper conduits], [風格: cyber-industrial dystopian concept art, desaturated teal-and-rust palette, gritty decayed textures], [光影/材質: single cold volumetric light shaft from broken skylight, volumetric haze, brushed metal with patina, cinematic 35mm, f/2.8], ultra-detailed, 8k",
+      "negative_prompt": "blurry, lowres, oversaturated, cartoon, watermark, text, deformed geometry, plastic look, lens flare abuse",
+      "visual_expectation": "工業廢墟的蒼涼電影感，冷色光柱貫穿鏽蝕渦輪，適合作為暗色調工業風主視覺卡片",
+      "suggested_tags": ["cyber-industrial", "dystopian", "concept-art"]
+    },
+    {
+      "id": "2026-12-15-p2",
+      "style": "Hyper-Minimalism",
+      "prompt": "Single matte white ceramic sphere floating above an endless pale-grey plane, [核心主體: lone geometric sphere], [風格: futuristic minimalism, clean surfaces, high-tech calm, Bauhaus-informed composition, 90% negative space], [光影/材質: soft top-down studio light, subtle ambient occlusion, satin ceramic material with faint subsurface scattering], product photography, 8k",
+      "negative_prompt": "clutter, busy background, harsh shadows, text, watermark, oversaturated colors, noise, multiple objects",
+      "visual_expectation": "極簡高級感，單一球體＋大量留白，適合主打『高價值、低噪音』的精品卡片定位",
+      "suggested_tags": ["minimalism", "product-photography", "bauhaus"]
+    },
+    {
+      "id": "2026-12-15-p3",
+      "style": "Bio-Organic x Mecha",
+      "prompt": "Close-up of a translucent biomechanical orchid with chrome-grown vascular stems, [核心主體: bio-organic orchid fused with mecha exoskeleton petals], [風格: bio-organic sci-fi concept art, organic-mechanical hybrid, iridescent chrome and living tissue contrast], [光影/材質: macro lens, shallow depth of field, bioluminescent cyan rim light, wet membrane reflections on chrome, volumetric subsurface glow], hyper-detailed, 8k",
+      "negative_prompt": "cartoon, flat colors, blurry, watermark, text, lowres, symmetrical mandala, oversharpened edges",
+      "visual_expectation": "有機與機械的衝突美感，螢光青色邊光描繪鉻質花瓣，強烈吸睛的實驗性風格卡片",
+      "suggested_tags": ["bio-organic", "mecha", "macro", "sci-fi"]
+    }
+  ],
+  "next_step": "執行 prompt-gallery-industrial-addition 進行物理部署（生成圖片 → 審核 → 移交 production）"
+}

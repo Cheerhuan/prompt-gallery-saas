@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-11",
+  "trend_sources": [
+    "https://www.neura.market/directories/midjourney/prompts/10-prompts-to-spark-viral-ai-art-in-2026",
+    "https://www.aiphotogenerator.net/blog/2026/05/concept-art-styles"
+  ],
+  "trends": ["Hyperrealistic Macro / Impossible Subjects", "Bioluminescent Bio-Organic", "Retro-Futurism"],
+  "proposals": [
+    {
+      "id": "20261211-macro-01",
+      "title": "Cyber-Industrial Macro: Molten Watchworks",
+      "prompt": "Hyperrealistic macro photography of a disassembled mechanical watch floating in zero gravity, gears suspended mid-motion, brushed titanium and molten gold soldering seams, shallow depth of field at f/1.4, 100mm macro lens, cyan-tinted studio rim lighting against deep charcoal background, water droplets beading on polished metal surfaces, ultra-detailed texture, 8k",
+      "negative_prompt": "blurry, plastic look, low contrast, cartoon, watermark, oversaturated, deformed gears, text",
+      "visual_expectation": "工業精準感強烈的懸浮機械微距，鈦金屬冷光與熔金對比，適合 Cyber-Industrial 系列",
+      "suggested_ratio": "1:1",
+      "status": "staging"
+    },
+    {
+      "id": "20261211-bio-02",
+      "title": "Bio-Organic: Bioluminescent Jellyfish Cathedral",
+      "prompt": "Translucent bioluminescent jellyfish reimagined as gothic cathedral architecture, glass-like bell with glowing cyan and violet veins, drifting spores of light in dark abyssal water, volumetric god rays from above, subsurface scattering on membranes, cinematic wide shot, ultra-detailed organic textures, dark aquatic atmosphere, 8k",
+      "negative_prompt": "murky water, flat lighting, low detail, cartoon, text, watermark, oversharpened, deformed anatomy",
+      "visual_expectation": "深海發光生物與建築結構融合，青紫光暈營造神聖感，適合 Bio-Organic 系列",
+      "suggested_ratio": "4:5",
+      "status": "staging"
+    },
+    {
+      "id": "20261211-retro-03",
+      "title": "Retro-Futurism: 1970s Orbital Diner",
+      "prompt": "Retro-futuristic roadside diner orbiting Saturn, 1970s American chrome-and-neon interior, orange-and-cream color palette with warm tungsten lighting, panoramic window revealing Saturn's rings at dusk, Kodachrome film grain, anamorphic lens flare, symmetrical wide-angle composition, cinematic color grading, highly detailed, 8k",
+      "negative_prompt": "modern minimalist, cold blue tones, digital artifacts, low resolution, text, watermark, cluttered composition",
+      "visual_expectation": "復古暖色太空公路旅館，土星環窗外景，高對比膠片質感，適合 Retro-Futurism 系列",
+      "suggested_ratio": "16:9",
+      "status": "staging"
+    }
+  ]
+}

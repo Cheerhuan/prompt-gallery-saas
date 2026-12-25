@@ -310,5 +310,61 @@
     "status": "partial",
     "pass_rate": "transport 100% (10/10 pages 200 after -L, re-verified this run with fresh probes /tmp/audit/1221/); render 100% (10/10 img tags mount exact assets, og:image present, Full Prompt + Anatomy blocks intact, no Preview-Unavailable fallback); upstream assets 10/10 via GET (lexica HEAD 405 = known, GET 200 image/jpeg, byte sizes identical to 12-19 cache => content-addressed unchanged); visual probe DEFERRED - vision backend 503 content-safety unavailable (8th occurrence; 3 attempts incl. 120s backoff)",
     "action": "no blacklist/config changes (zero new fidelity evidence possible this run); 3rd consecutive re-run of 12-19 deferred sample, cached probes /tmp/audit/1219/ still valid; duplicate-content finding (518 ~ 553, 'katsuhiro otomo' already blacklisted) unchanged; pipeline stall day 21 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-24T00:10:00.000000",
+    "type": "visual-audit",
+    "count": 10,
+    "ids": [
+      "501",
+      "506",
+      "511",
+      "518",
+      "522",
+      "531",
+      "535",
+      "539",
+      "556",
+      "557"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (10/10 pages 200 after -L, re-verified with fresh probes /tmp/audit/1224/); render (tag-level) 10/10 img tags mount exact upstream assets, og:image present; upstream assets 10/10 GET 200 image/jpeg (86KB-805KB); visual probe DEFERRED - vision backend 503 content-safety unavailable (9th consecutive occurrence; 3 attempts incl. 120s backoff)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); 4th consecutive re-run of 12-19 deferred sample (caches /tmp/audit/1219,/tmp/audit/1221,/tmp/audit/1224/); duplicate-content finding (518 ~ 553, 'katsuhiro otomo' already blacklisted) unchanged; no new deliveries in past 7 days - pipeline stall day 24 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-25T00:10:00.000000",
+    "type": "visual-audit",
+    "count": 8,
+    "ids": [
+      "540",
+      "543",
+      "553",
+      "556",
+      "557",
+      "560",
+      "562",
+      "564"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (8/8 pages 200 with correct titles; 8/8 upstream img GET 200 image/jpeg for 540/543/553/556/557/560/562; 564 = known picsum smoke-test 302, already in broken_legacy_images flags); visual probe DEFERRED - vision backend 503 content-safety unavailable (10th consecutive occurrence; 1 attempt this run)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); sample rotated to most-recent deployed cohort 540-564; 564 picsum smoke-test status re-confirmed (302 redirect, filtered from gallery); pipeline stall day 25 (max id 564, no new cards since 11-30)"
+  },
+  {
+    "timestamp": "2026-12-26T00:12:00.000000",
+    "type": "visual-audit",
+    "count": 8,
+    "ids": [
+      "502",
+      "508",
+      "515",
+      "523",
+      "530",
+      "537",
+      "553",
+      "556"
+    ],
+    "status": "partial",
+    "pass_rate": "transport 100% (8/8 pages 200 with correct titles); upstream assets 8/8 GET 200 image/jpeg (110KB-428KB: 502/508/553/556 lexica, 515/523/530/537 meigen); visual probe DEFERRED - vision backend 503 content-safety unavailable (11th consecutive occurrence; 2 attempts)",
+    "action": "no blacklist/config changes (zero new fidelity evidence possible this run); sample rotated to never-audited legacy IDs (502/508/515/523/530/537) + 2 queue controls (553/556); probes cached /tmp/audit/1226/card_*.img for re-run; pipeline stall day 26 (max id 564, no new cards since 11-30)"
   }
 ]

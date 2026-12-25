@@ -1,0 +1,91 @@
+{
+  "date": "2026-12-09",
+  "type": "visual-audit",
+  "cohort_ids": [
+    "543",
+    "553",
+    "556",
+    "557",
+    "560",
+    "562"
+  ],
+  "sample_size": 6,
+  "sampling_basis": "random 6 of 7 cards from the 2026-12-06 deploy (540 not drawn); cohort overlaps 12-08 audit for re-confirmation",
+  "layers": {
+    "transport": {
+      "checked": 6,
+      "passed": 6,
+      "note": "all 6 upstream image assets resolve (lexica full_jpg x3, meigen CDN x3); no 404, no empty shells"
+    },
+    "render_probe": {
+      "checked": 6,
+      "passed": 6,
+      "note": "all 6 detail pages HTTP 200 (30-40KB), <img> src + og:image point to the exact assets probed; no Preview-Unavailable fallback"
+    },
+    "content_scoring": {
+      "checked": 6,
+      "passed": 3,
+      "note": "meigen 3/3 PASS (Q9 F9); lexica 0/3 (553 FAIL F3, 556 FAIL F6, 557 WARN F9 w/ garbled exact-copy signage) - mirrors 12-08 pattern exactly"
+    }
+  },
+  "pass_rate": 0.5,
+  "render_pass_rate": 1.0,
+  "per_card": {
+    "543": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 9,
+      "verdict": "PASS",
+      "note": "typography lands clean"
+    },
+    "553": {
+      "source": "lexica.art",
+      "q": 8,
+      "fid": 3,
+      "verdict": "FAIL",
+      "note": "3rd consecutive style failure: Otomo cel-shade ignored, photoreal CG (11-29 F2, 12-08 F2, 12-09 F3)"
+    },
+    "556": {
+      "source": "lexica.art",
+      "q": 8,
+      "fid": 6,
+      "verdict": "FAIL",
+      "note": "bootleg-VHS aesthetic ignored + garbled ad-board text (2nd consecutive)"
+    },
+    "557": {
+      "source": "lexica.art",
+      "q": 9,
+      "fid": 9,
+      "verdict": "WARN",
+      "note": "subjects incl. Peach land; 'Familly' garbled holiday sign persists"
+    },
+    "560": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 9,
+      "verdict": "PASS",
+      "note": "cosmetic 4-point sparkle watermark bottom-right"
+    },
+    "562": {
+      "source": "meigen.ai",
+      "q": 9,
+      "fid": 9,
+      "verdict": "PASS",
+      "note": "photoreal+Pixar fusion convincing"
+    }
+  },
+  "optimization": {
+    "blacklist_added": [],
+    "keywords_added": [
+      "katsuhiro otomo"
+    ],
+    "preferred_added": [],
+    "reason": "553's keyword 'Katsuhiro Otomo' now deterministically failed style fidelity in 3 consecutive audits on lexica (F2/F2/F3). Stopgap keyword block at discovery until the import-time bare-'in X style' expansion fix (review_flags) lands. No source-level blacklist: lexica renders 100% and dominates raw quality 8-9 on non-style-anchored prompts (12-07 cohort 3/3 PASS); meigen.ai fidelity proven 7/7 across 3 audits -> both stay preferred."
+  },
+  "notes": [
+    "556 already in regeneration_queue (12-08); 553/557 already queued - no queue changes, no duplicates",
+    "no new failure modes vs 12-08; same 2 defect classes: lexica style-anchored ignores + lexica exact-copy typography garble",
+    "meigen.ai now Q9/F9 across 5 cards sampled over 3 audits (543,549,550,560,562) - strongest preferred source"
+  ],
+  "verdict": "策展質量穩定"
+}

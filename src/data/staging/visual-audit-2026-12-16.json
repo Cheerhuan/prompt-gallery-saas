@@ -1,0 +1,29 @@
+{
+  "date": "2026-12-16",
+  "sample": [
+    "505",
+    "529",
+    "514",
+    "536",
+    "534",
+    "542",
+    "556",
+    "561"
+  ],
+  "sample_strategy": "rotation: 5 never-audited legacy (505,529,514,536,534 from 501-539) + 3 regen-queue controls (542,556,561)",
+  "metrics": {
+    "transport": "8/8",
+    "render": "deferred",
+    "content": "deferred"
+  },
+  "vision_backend": "NVIDIA VL hangs >300s on image payloads; DeepSeek 402",
+  "objective_checks": {
+    "542_canvas": "800x1200 vs 1200x1200 declared - 4th machine confirmation"
+  },
+  "open_findings": [
+    "pipeline stall day 16",
+    "542 canvas contract violation persists",
+    "556 VHS-aesthetic failure unverified this run"
+  ],
+  "actions": "none (degraded run)"
+}

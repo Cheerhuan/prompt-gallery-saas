@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-12-20-01",
+    "title": "Cross-Bedded Sandstone Vessel — Aeolian Strata Study",
+    "full_prompt": "Hand-thrown sandstone vessel carved from a single block of cross-bedded aeolian sandstone, surface showing undulating wind-deposited strata bands at a consistent 12-degree dip, honed matte finish with fine quartz grain visible at macro scale. Shot as a 100mm macro product photograph, focus-stacked at f/11, raking strip light positioned 25 degrees off axis from camera-left so each stratum casts a hair-thin shadow line; warm ochre-to-rose mineral palette, background a seamless mid-grey sweep with 1-stop negative fill on the right edge to keep the form sculptural.",
+    "negative_prompt": "bloom, HDR halo, plastic sheen, oversaturated, glossy CG render, cartoon, text, watermark, people, low resolution, lens flare, chromatic aberration",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 3:2 hero product frame. Vessel centred on seamless grey sweep, strata bands reading as topographic contour lines across the body. Palette: ochre, rose, warm cream. Raking light from camera-left creating parallel micro-shadows along every layer; shallow depth fall-off into grey background.",
+    "expected_visual": "Communicates sedimentary time as a premium material story for homeware and architectural surface brands.",
+    "anatomy": {
+      "subject": "Sandstone vessel with cross-bedded strata",
+      "style": "Hyper-Tactile Materiality / aeolian geology material study",
+      "technical": "100mm macro, f/11 focus-stacked, raking strip light 25° off-axis, 1-stop negative fill"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Aeolian geology axis per curation batch ledger 2026-12-10 recommendation; gap analysis 2026-12-20: 'aeolian'/'sandstone'/'cross-bed' all 0 hits in prompts.json (564 entries)",
+    "created_at": "2026-12-20"
+  },
+  {
+    "id": "curation-2026-12-20-02",
+    "title": "Yardang Ridge, Wind Hour — Blue-Hour Aeolian Landscape",
+    "full_prompt": "Cinematic wide shot of a wind-carved yardang ridge in a high desert, streamlined flutes and grooves carved into compacted lacustrine silt running parallel to prevailing wind direction, knife-edged crests catching the last blue-hour skylight. Captured on a 35mm tilt-shift lens at f/8 with the plane of focus aligned to the ridge line, cool 6800K ambient balanced against a single low warm rim from the set sun behind camera; airborne dust fraction visible as subtle volumetric haze, no stars, sky a deep graduated indigo, foreground packed-loess texture readable to 2 metres.",
+    "negative_prompt": "HDR halo, oversaturated, fantasy colours, lens flare, bloom, cartoon, illustration style, text, watermark, people, vehicles, low resolution, star field",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Wide cinematic 21:9 frame. Yardang ridge slicing diagonally from lower-left to upper-right, fluted grooves leading the eye; indigo-to-slate sky gradient, faint warm rim light on crests, dust haze near ground level. Mood: patient geological time, industrial-minimal.",
+    "expected_visual": "Position wind erosion as cinematic-scale material storytelling for brand films and environmental campaigns.",
+    "anatomy": {
+      "subject": "Fluted yardang ridge at blue hour",
+      "style": "Cinematic landscape / aeolian geomorphology",
+      "technical": "35mm tilt-shift, f/8, 6800K ambient vs warm rim, volumetric dust haze"
+    },
+    "model": "Flux.1 Pro / Midjourney V7",
+    "tier": "pro",
+    "source_trend": "Aeolian geology axis (ledger 2026-12-10); 'yardang'/'loess'/'dune' 0 hits in prompts.json gap analysis 2026-12-20; complements basalt/travertine geological quadrants already covered",
+    "created_at": "2026-12-20"
+  },
+  {
+    "id": "curation-2026-12-20-03",
+    "title": "Shou Sugi Ban Panel — Charred Timber Carbon-Texture Study",
+    "full_prompt": "Editorial illustration-grade close-up of a shou sugi ban charred cedar panel, alligator-cracked carbon layer partially brushed away to reveal amber resin-rich earlywood veins running vertically, matte carbon-black crust with faint silver-blue iridescence at the crack edges. Rendered as a 90mm macro flat-lay study at f/9, single large softbox at 45 degrees with black negative fill opposite, so crack shadows deepen without fill bounce; palette strictly carbon black, burnt umber, honey amber, with a single hairline of pale sapwood entering frame from the right edge.",
+    "negative_prompt": "glossy plastic sheen, oversaturated, HDR halo, bloom, cartoon, flat vector look, text, watermark, people, low resolution, smoke effects, flames",
+    "category": "illustration",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Square or 4:5 texture-study frame filling edge to edge with the charred panel. Vertical amber grain veins fracturing through matte black carbon crust; softbox at 45° giving crisp crack shadows, slight silver sheen on crack ridges. Editorial material-swatch mood.",
+    "expected_visual": "Gives architects and surface-material brands a premium carbonised-wood texture asset with genuine craft provenance.",
+    "anatomy": {
+      "subject": "Charred cedar panel with brushed carbon crust",
+      "style": "Hyper-Tactile Materiality / pyrolytic wood craft study",
+      "technical": "90mm macro, f/9 flat-lay, 45° softbox + black negative fill"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Ledger 2026-12-10 recommendation pairing aeolian geology with heat-treated timber; 'sugi'/'charred wood' 0 hits in prompts.json gap analysis 2026-12-20; contrasts with the batch's two cool geology cards (fire/process axis)",
+    "created_at": "2026-12-20"
+  }
+]

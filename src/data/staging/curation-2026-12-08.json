@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-12-08-01",
+    "title": "Basalt Column Monolith — Quarry-Cut Material Study",
+    "full_prompt": "Product still life of a quarried hexagonal basalt column monolith standing upright on a brushed-steel plinth, crisp columnar jointing running its full length, matte micro-crystalline surface pitted with shallow vesicles and a dust-fine chalk-white cut across the top face; museum material-catalogue photography, a single raking strip light at 25 degrees from camera-left carving hard shadow into the fluted facets, faint cool fill from a silver card at camera-right and nothing else, graphite-grey seamless sweep behind; 100mm macro lens at f/11, focus-stacked front to back, ISO 64, colour-checked to neutral grey; mineral behaviour rendered exactly - silica speckle in the grain, iron-oxide staining seeping along the joints, no polish, no wetting, no added glow.",
+    "negative_prompt": "plastic sheen, glossy resin imitation, lava glow, HDR halo, bloom, oversaturation, 3d render look, text, watermark, logo, people, blurry, low resolution",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Vertical 3:4 frame; centered hexagonal basalt prism on a steel plinth against a graphite-grey sweep; hard raking key light from camera-left at 25 degrees creating strong facet-to-shadow contrast; cool neutral palette of charcoal with iron-oxide rust along the joints; museum-catalogue stillness, zero props.",
+    "expected_visual": "A museum-grade material study that reads as premium volcanic-stone branding - cold, dense, geological authority concentrated in a single object.",
+    "anatomy": {
+      "subject": "hexagonal basalt column monolith on brushed-steel plinth",
+      "style": "museum material-catalogue product photography",
+      "technical": "100mm macro at f/11, focus stack, raking strip light 25 degrees camera-left, silver-card fill, ISO 64"
+    },
+    "model": "Flux.2 Pro",
+    "tier": "free",
+    "source_trend": "Hyper-Tactile Materiality wave (CivitAI hyperrealism + material-study tags, Nov 2026) and the Cliprise Feb-2026 model hierarchy ranking Flux 2 Pro #1 for product accuracy; fills 0-hit keyword gaps volcanic/basalt/columnar (audit 2026-12-08).",
+    "created_at": "2026-12-08"
+  },
+  {
+    "id": "curation-2026-12-08-02",
+    "title": "Anodized Interference Spectrum — Titanium Specimen Plate 01",
+    "full_prompt": "Technical specimen-chart illustration of six anodized titanium coupons arranged in a strict two-by-three grid, each coupon shifted to a different interference colour - bronze, violet, cyan, gold, indigo, champagne - the hue produced by oxide-layer thickness alone, never pigment; Swiss precision-engineering graphics language, single-weight hairline linework with registration crosses and thickness callouts in microns, set on warm off-white paper with visible fibre grain and one metallic bronze overprint; the depicted scene lit by a single 45-degree coplanar softbox with a black flag below to suppress specular scatter, so every chip reads flat and measured; finished as a limited two-plate screenprint with crisp dot gain at the edges.",
+    "negative_prompt": "rainbow oil-slick mess, holographic foil, gradient background, watercolour blur, sketchy pencil lines, misspelled labels, watermark, signature, 3d render, photo frame, oversaturation",
+    "category": "illustration",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 3:4; six titanium coupon chips in a 2x3 grid on warm off-white paper; hairline black linework with micron callouts and registration crosses; interference colours from bronze to champagne as the only saturated hues; screenprint texture with visible paper fibre.",
+    "expected_visual": "A collectible engineering-plate look for material-luxury branding - colour as a byproduct of physics, not decoration.",
+    "anatomy": {
+      "subject": "six anodized titanium specimen coupons in a 2x3 grid",
+      "style": "Swiss precision-engineering graphics / technical specimen plate",
+      "technical": "two-plate screenprint, metallic bronze overprint, depicted 45-degree coplanar softbox, hairline linework, micron callouts"
+    },
+    "model": "Midjourney v7",
+    "tier": "pro",
+    "source_trend": "Surface-treatment axis from curation-batch-ledger 2026-12 gap list (anodiz: 0 hits before this batch); Swiss engineering-plate aesthetic aligned with CivitAI technical-style momentum; Midjourney ranked #1 for artistic style in the Cliprise Feb-2026 hierarchy.",
+    "created_at": "2026-12-08"
+  },
+  {
+    "id": "curation-2026-12-08-03",
+    "title": "Ferro-Slag Pour — Blue-Hour Industrial Igneous",
+    "full_prompt": "Cinematic wide shot of molten ferro-slag being poured from a steel-mill ladle at blue hour, the viscous melt folding into ropy pahoehoe-like coils as it cools from incandescent orange to obsidian-black glass; industrial documentary cinematography, exposure keyed to the molten stream so the surrounding yard falls into deep teal shadow, drifting sparks as practical points of light, faint steam catching a backlight from camera-right; anamorphic 40mm lens at T2.8, 1/48s shutter with slight motion smear inside the pour, filmic highlight rolloff; material behaviour exact - a wrinkling surface skin where the flow freezes, gas bubbles venting through the crust, cracks opening to reveal liquid glow beneath.",
+    "negative_prompt": "fantasy volcano, lava monsters, HDR halo, crushed orange oversaturation, bloom, cartoon, text, watermark, people in close-up, deformed machinery, low resolution",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "16:9 cinematic frame; ladle pouring glowing slag from upper-left, ropy coils pooling mid-frame; blue-hour steel yard in deep teal shadow; incandescent orange-to-black gradient as the dominant read; drifting sparks as bokeh points.",
+    "expected_visual": "An industrial-sublime hero frame for byproduct-as-material storytelling - the moment industrial waste freezes into obsidian.",
+    "anatomy": {
+      "subject": "molten ferro-slag pour from a steel-mill ladle",
+      "style": "industrial documentary cinematography",
+      "technical": "anamorphic 40mm at T2.8, 1/48s shutter, exposure keyed to melt, blue-hour ambient, teal shadow"
+    },
+    "model": "Flux.2 Pro",
+    "tier": "pro",
+    "source_trend": "Industrial-byproduct axis from curation-batch-ledger (slag: 0 hits before this batch); deepens existing incidental obsidian mentions (prompts.json ids 9/285/391 are decor or naming, none are material studies); Flux 2 Pro top photorealism tier per Cliprise Feb-2026 guide.",
+    "created_at": "2026-12-08"
+  }
+]

@@ -15,9 +15,9 @@
     "meigen.ai",
     "lexica.art"
   ],
-  "updated_at": "2026-12-14T14:30:00.000000",
-  "updated_by": "hermes-cron-visual-audit-2026-12-14b",
-  "rationale": "2026-12-14 第二輪視覺審計（本輪抽未審計過的新鮮 ID：541/542/544/545/551/555/558/561 + 對照組 553）: transport 9/9, render 9/9, content 7/9=78%。meigen 4/5（551 FAIL F2 再確認）、lexica 非錨定 3/3 PASS（544/545/555）、553 對照組第 7 次 FAIL。blacklist +0, sources 不變, demotion trigger 未命中。545/561 本輪 PASS 為判讀變異（資產未變），維持佇列。pipeline stall 持續（最後部署 11-30）。",
+  "updated_at": "2026-12-26T00:12:00.000000",
+  "updated_by": "hermes-cron-visual-audit-2026-12-26",
+  "rationale": "2026-12-26 視覺審計（抽樣 8 筆：從未審計 legacy 502/508/515/523/530/537 + 佇列對照 553/556）：transport 8/8、上游資產 8/8 GET 200 image/jpeg，零黑名單異動。視覺 probe DEFERRED — vision backend 503（連續第 11 次）。pipeline stall day 26（11-30 起無新卡，max id 564）。「katsuhiro otomo」維持黑名單；lexica demotion trigger 條件不變（非錨定 lexica 失敗才降級），本輪無新 fidelity 證據故未觸發。",
   "regeneration_queue": [
     {
       "id": "551",
@@ -28,7 +28,7 @@
     {
       "id": "542",
       "title": "Luxury Glamour Portrait",
-      "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared (2026-12-14: file 指令機器確認仍為 800x1200，違規持續，視覺模型 PASS 不採信)",
+      "reason": "canvas contract broken: 800x1200 delivered vs 1200x1200 declared (2026-12-14: file 指令機器確認仍為 800x1200，違規持續，視覺模型 PASS 不採信) (2026-12-15: 第 3 次機器確認 800x1200，違規持續)",
       "added": "2026-11-28"
     },
     {
@@ -58,7 +58,7 @@
     {
       "id": "556",
       "title": "A gritty late-night World Cup Final under flickering stadium floodlights. Ian McKellen as Gandalf from Lord of the Rings",
-      "reason": "fidelity 6/10: wizard-mid-volley subject lands (raw quality 9/10) but the requested 'gritty bootleg VHS / 2000s sports zine' aesthetic is completely absent (render is clean and polished), background ad-board text and jersey numbers are AI gibberish, lower legs/boots slightly elongated (audit 2026-12-08, re-confirmed 2026-12-09 F6, 2026-12-10 F3: aesthetic directive still ignored, ad-board gibberish persists) (2026-12-13: 判讀變異 — 本輪 F9 PASS 但 ETag 資產未變，維持佇列待 ≥3/4 一致性裁決)",
+      "reason": "fidelity 6/10: wizard-mid-volley subject lands (raw quality 9/10) but the requested 'gritty bootleg VHS / 2000s sports zine' aesthetic is completely absent (render is clean and polished), background ad-board text and jersey numbers are AI gibberish, lower legs/boots slightly elongated (audit 2026-12-08, re-confirmed 2026-12-09 F6, 2026-12-10 F3: aesthetic directive still ignored, ad-board gibberish persists) (2026-12-13: 判讀變異 — 本輪 F9 PASS 但 ETag 資產未變，維持佇列待 ≥3/4 一致性裁決) (2026-12-15: 第 5 次確認 F5 — 乾淨電影感渲染，VHS/運動誌美學仍全數缺席，廣告板文字+球衣號碼 216/716 亂碼，背景球員臉部糊化)",
       "added": "2026-12-08"
     }
   ],
@@ -71,7 +71,8 @@
         "551",
         "557",
         "561",
-        "556"
+        "556",
+        "526"
       ]
     },
     "broken_legacy_images": {

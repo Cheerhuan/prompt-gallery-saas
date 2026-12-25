@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-12-10-01",
+    "title": "Honed Travertine Vessel — Sedimentary Banding Study",
+    "full_prompt": "Product still life of a lathe-turned vessel in warm ivory Roman travertine, horizontal sedimentary banding running true around the body, open pores left unfilled for a matte tumbled honesty, one hairline quarried fleck at the rim; warm-neutral interior-catalogue photography, a single large softbox at 45 degrees camera-left with a black negative flag camera-right to deepen pore shadow, plus a low raking accent grazing along the banding so each calcium-carbonate stratum throws its own micro-shadow; 100mm macro at f/11, focus-stacked front to back, ISO 64, colour-checked neutral; material behaviour exact - dry chalky stone with zero gloss and no wet-look, banding depth shifting where the saw crossed fossiliferous layers, walnut plinth grain running horizontal.",
+    "negative_prompt": "glossy polish, wet stone look, CGI render, plastic sheen, HDR halo, bloom, oversaturation, fake painted veins, marble-look ceramic, text, watermark, logo, people, blurry, low resolution",
+    "category": "product",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 3:4 product frame; single ivory travertine vessel centered on a walnut plinth against a warm greige sweep; 45-degree softbox key from camera-left, black flag right; horizontal banding and open pores as the dominant texture read; warm neutral palette, zero props.",
+    "expected_visual": "A warm-neutral material-study still life that sells the 2026 travertine comeback as premium interior-brand imagery.",
+    "anatomy": {
+      "subject": "lathe-turned warm-ivory travertine vessel on a walnut plinth",
+      "style": "warm-neutral interior-catalogue material photography",
+      "technical": "100mm macro at f/11, focus stack, 45-degree softbox camera-left, black negative flag, raking banding accent, ISO 64"
+    },
+    "model": "Flux.2 Pro",
+    "tier": "free",
+    "source_trend": "Ledger-directed sedimentary axis: travertine 0 hits in prompts.json (gap audit 2026-12-10); Ollin Surfaces 'Natural Stone Design Trends 2026' names travertine the warm-neutral leader under 'Texture & Tactility - rough and exact at once'; travertine comeback corroborated by Texas Travertine and Citadel Spaces 2026 trend pages.",
+    "created_at": "2026-12-10"
+  },
+  {
+    "id": "curation-2026-12-10-02",
+    "title": "Blue-Hour Tufa Terraces — Mineral Overflow Study",
+    "full_prompt": "Cinematic wide landscape of tiered travertine tufa terraces at blue hour, shallow thermal pools spilling in thin veils of water over cream calcium-carbonate crust, fresh overflow glistening wet while the older front tiers dry to a chalky matte; geothermal steam drifting upstage through a low 10-degree grazing skylight that rims every terrace edge, cool ambient blue balancing the warm ivory mineral; 35mm lens at f/8, two-second tripod exposure smoothing each cascade to glass while the crust stays crisp, filmic highlight rolloff, natural grade; material behaviour exact - rimstone dams holding water in stepped sheets, faint algal tint only at the warmest vents, no fantasy colour, no glow added.",
+    "negative_prompt": "teal-and-orange grade, HDR halo, bloom, lens flare, glowing fantasy water, neon aurora, tilt-shift miniature effect, painting, cartoon, people, boardwalks, text, watermark, low resolution",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "16:9 cinematic frame; stepped ivory terraces receding from lower-left to upper-right, thin water veils between rimstone dams; low grazing rim light along each terrace edge, backlit geothermal steam upstage; blue-hour cool ambience over warm cream stone.",
+    "expected_visual": "A geothermal-sublime hero frame - sedimentary geology read as slow-motion architecture, suited to travel-grade and material-brand storytelling.",
+    "anatomy": {
+      "subject": "tiered travertine tufa terraces with overflowing thermal pools",
+      "style": "blue-hour geothermal documentary cinematography",
+      "technical": "35mm at f/8, 2s tripod exposure, 10-degree grazing skylight, filmic rolloff, natural grade"
+    },
+    "model": "Flux.2 Pro",
+    "tier": "pro",
+    "source_trend": "Ledger-directed hot-spring axis extending the 2026-12-08 igneous batch: tufa/terraced/calcium all 0 hits (gap audit 2026-12-10); scales Hyper-Tactile Materiality from object to landscape, matching the tactile-natural-stone demand documented in Ollin Surfaces 2026 trends.",
+    "created_at": "2026-12-10"
+  },
+  {
+    "id": "curation-2026-12-10-03",
+    "title": "Bacterial Cellulose Swatch Plate — Biofabrication Textile Study",
+    "full_prompt": "Editorial illustration of a biofabrication specimen sheet: six lab-grown bacterial-cellulose textile swatches pinned in a strict two-by-three grid to a matte charcoal board, each grown to a different finish - translucent wet-cast hydrogel sheet, crinkled air-dried leather, layered laminate showing concentric growth rings, an oxidized-copper-dyed square, a tea-stained beige, one embedded with suspended fibre threads; Swiss materials-library graphics, single-weight hairline borders and small circular index dots only, warm off-white ground with paper fibre grain, one bronze overprint accent; depicted lighting a single 30-degree coplanar softbox so translucency blooms only where the cellulose thins, subsurface glow at every swatch edge, crisp vector-clean edges.",
+    "negative_prompt": "photo-realistic 3d render, glossy plastic look, neon colours, oversaturation, sketchy pencil lines, watercolour bleed, misspelled labels, text, watermark, signature, cartoon mascots, blurry, flat lighting",
+    "category": "illustration",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 3:4; six cellulose swatches in a 2x3 grid on charcoal board over warm off-white paper; finishes from translucent hydrogel to crinkled dried leather; hairline borders and index dots, one bronze overprint accent; Swiss specimen-sheet composure.",
+    "expected_visual": "A collectible biofabrication plate that positions lab-grown textile as luxury material branding - growth rings instead of weave.",
+    "anatomy": {
+      "subject": "six bacterial-cellulose textile swatches in a 2x3 grid",
+      "style": "Swiss materials-library specimen-sheet illustration",
+      "technical": "depicted 30-degree coplanar softbox, subsurface edge glow, hairline linework, paper fibre grain, bronze overprint"
+    },
+    "model": "Midjourney v7",
+    "tier": "pro",
+    "source_trend": "Ledger-directed biofabrication axis: biofabric 0 hits (gap audit 2026-12-10); demand confirmed by Biofabrication 2026 conference programme (hydrogel materials engineering), Domus Academy 'The Era of Biomaterials in Fashion 2026' and Fast Company 'most innovative material design of 2026'; deliberately avoids the already-consumed mycelium/algae keywords of the 2026-11-30 batch.",
+    "created_at": "2026-12-10"
+  }
+]

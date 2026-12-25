@@ -1,0 +1,62 @@
+[
+  {
+    "id": "curation-2026-12-07-01",
+    "title": "Tungsten Time Capsule — 1980s Mall-Studio Portrait",
+    "full_prompt": "A 1980s shopping-mall studio portrait, shot on 35mm colour negative at ISO 200: adult subject seated on a faux-marble plinth against a mottled slate-blue vinyl backdrop, wearing an oversized ivory blazer with padded shoulders and a brushed-brass watch, voluminous blow-dried hair with visible flyaways. One 3200K tungsten key through a 90cm umbrella at 45 degrees camera-left, a second tungsten source bounced off a silver reflector at half strength, and the backdrop lit 1.5 stops under the face so its marbling reads. Deliberate halation around highlights, a 2-stop soft-focus glow filter on the taking lens, mild magenta shift in the shadows, grain visible at 100 percent, edge vignetting from the 85mm f/2 at close focus.",
+    "negative_prompt": "digital sharpness, HDR clarity, LED colour temperature, modern streetwear, smartphones, ring-light catchlights, plastic skin retouching, text, watermark, logo, 4K crispness, frozen studio strobe look, pure black background, grim expression, extra fingers, distorted hands",
+    "category": "portrait",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Portrait 4:5. Subject centred on the plinth, backdrop marbling visible around head and shoulders, hands relaxed on lap. Palette: ivory blazer, slate-blue mottled backdrop, warm tungsten skin, brushed-brass accents. Dominant read = real 35mm grain with halation and soft-focus glow, nothing digital. Light: warm 3200K umbrella key at 45 degrees camera-left, silver-bounce fill at half strength, backdrop one-and-a-half stops under the face.",
+    "expected_visual": "The early-2026 viral look reproduced with film discipline: a nostalgia portrait that flatters the subject while reading as a genuine analog artefact — high share-rate for social, strong fit for personalisation presets.",
+    "anatomy": {
+      "subject": "Seated 1980s studio-portrait subject with voluminous hair and padded-shoulder ivory blazer",
+      "style": "1980s mall-studio glamour photography on analogue colour negative",
+      "technical": "85mm f/2, ISO 200 35mm, 3200K tungsten umbrella key 45 degrees left, silver-bounce fill, backdrop -1.5 stops, 2-stop glow filter, halation, 4:5"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "The '80s studio portrait is named the breakout ChatGPT look of early 2026 (PhotoGPT 2026 trend index), with regional variants spawning within weeks; nostalgia + flattery identified as the strongest viral combination. Gap check 2026-12-07: '1980s' 7, 'tungsten' 9, 'polaroid' 7 hits in the 564-card prompts.json — near-clean gap; distinct from 11-28 beeswax softness study and 11-29 forged/riso material cards.",
+    "created_at": "2026-12-07"
+  },
+  {
+    "id": "curation-2026-12-07-02",
+    "title": "Desk-Scale Collectible Proof — Figure Beside Its Own Blind Box",
+    "full_prompt": "A 120mm designer-vinyl collectible figure standing on a smoked-acrylic display base, photographed on a walnut desk beside its own 3mm kraft blind box with a die-cut window: the figure is a matte-painted astronaut with visible assembly parting lines, a 0.2mm silver paint-chip on the helmet rim and matte-to-satin transitions at every seam, while the box front carries one-colour indigo print on uncoated stock. Shot on a 90mm macro at f/5.6, focus-stacked from 14 frames, camera at figure eye-level 40cm back; one 1x2ft softbox as key at 30 degrees camera-left, a 5600K LED strip grazing from behind right to outline the helmet glass, and a white bounce card under the lens lifting the base shadow. The background falls to a soft grey home-office bokeh two stops under the figure, faint monitor glow at frame right.",
+    "negative_prompt": "photorealistic human, life-size person, cheap toy flash reflections, blown highlights, harsh specular hotspots, glossy blobby rendering, melted plastic look, gibberish text on packaging, brand logos, watermark, dust specks, fingerprints, tilted horizon, cluttered desk, blurry product edges",
+    "category": "ecommerce",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 3:2. Figure on the left third on the acrylic base, kraft blind box on the right third angled 15 degrees toward camera with the die-cut window facing lens, walnut desk surface occupying the bottom quarter, grey bokeh office behind. Palette: matte off-white suit, indigo one-colour print, smoked acrylic, warm walnut. Dominant read = manufactured collectible with real parting lines and paint chips, unmistakably a physical product not a 3D render. Light: softbox key 30 degrees left, rim LED strip behind right, under-lens bounce, background two stops under.",
+    "expected_visual": "The single biggest 2025-2026 image phenomenon (figurines) executed as commerce-grade product photography: works as a designer-toy shop hero shot and doubles as the 'turn yourself into a figure' personalisation mechanic with a believable physical-result read.",
+    "anatomy": {
+      "subject": "Designer-vinyl astronaut collectible with paint-wear details beside its kraft blind box",
+      "style": "Premium designer-toy product photography, catalogue proof shot",
+      "technical": "90mm macro f/5.6, 14-frame focus stack, softbox key 30 degrees left, 5600K rim strip, under-lens bounce card, background -2 stops, 3:2"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "3D collectible figurines are the dominant 2025-2026 mechanic: Nano Banana figurines drove Gemini's image model past 50 billion cumulative images and chibi/pet mini-figures are flagged as a recurring trend (PhotoGPT 2026 trend index). Gap check 2026-12-07: 'figurine' 31, 'blind-box' 22 hits in prompts.json, none staged as industrial product-photography cards; distinct from the 11-27 glass/titanium material studies.",
+    "created_at": "2026-12-07"
+  },
+  {
+    "id": "curation-2026-12-07-03",
+    "title": "Corridor 23:47 — Hi8 Found-Footage Still",
+    "full_prompt": "A single frame lifted from a 1990s Hi8 camcorder tape: a night-time suburban hallway filmed from shoulder height, a pale figure standing motionless at the far end beside a door left ajar, the wallpaper pattern breaking up into macroblock compression artefacts. Interlaced 480-line scan structure visible, chroma bleeding red into the carpet, a white timestamp '23:47 SEP 14 1996' burned into the lower right corner in VCR OSD type, autofocus hunting softness on the figure, audio-level bars ghosting in the top left. Light is the camera's own zoomable lamp at 3200K falloff, so the near doorway burns out while the corridor end drops into green-black noise; slight handheld sway, a tape wrinkle streak across the upper third, tracking-noise band along the bottom of the frame.",
+    "negative_prompt": "4K clarity, cinematic colour grade, teal-orange, anamorphic flare, modern interiors, LED lighting, film-grain aesthetic, dolly-smooth camera, HDR, clean skin tones, text other than the timestamp, watermark, cartoon, gore, jump-scare face, lens-dirt stickers",
+    "category": "cinematic",
+    "image": "",
+    "asset_status": "pending_generation",
+    "suggested_image_description": "Landscape 16:9 with 4:3-safe area centred. Corridor in one-point perspective, figure small at the vanishing point beside the ajar door, camera-lamp falloff burning out the near doorway. Palette: sodium-green blacks, magenta-chroma carpet, blown 3200K whites. Dominant read = genuine Hi8 tape damage — interlacing, macroblocks, tracking band — never a clean modern render. Light: on-camera lamp only, overexposed foreground falling to green-black noise at the far end.",
+    "expected_visual": "Opens the gallery's cleanest style gap (zero horror cards) with the Y2K analog-horror format that recurs every Halloween and dominates short-form video: usable for horror marketing, album covers and seasonal campaigns without any gore.",
+    "anatomy": {
+      "subject": "Motionless pale figure at the end of a suburban hallway filmed on camcorder",
+      "style": "1990s Hi8 found-footage analog horror, Y2K creepypasta",
+      "technical": "480i interlace, VCR OSD timestamp, macroblock artefacts, on-camera 3200K lamp, tape wrinkle + tracking band, 16:9 with 4:3 pillarbox"
+    },
+    "model": "GPT-Image-2 / Flux.1 Pro",
+    "tier": "pro",
+    "source_trend": "Ghostface Y2K horror trended September-October 2025 across Nano Banana and every major tool (PhotoGPT 2026 trend index) and recurs each Halloween season; analog-horror formats dominate short-form video. Gap check 2026-12-07: 'horror' 0 hits in the 564-card prompts.json — the single cleanest style gap on the board; distinct from Case #9 dark-fantasy concept art.",
+    "created_at": "2026-12-07"
+  }
+]

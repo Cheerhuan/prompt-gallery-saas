@@ -1,0 +1,20 @@
+## 🎨 Prompt 創意發想 | 2026-12-03
+
+**趨勢方向**: Cyber-Industrial, Hyper-Minimalism, Bio-Organic
+
+**提案 1**: [Massive modular industrial exoskeleton assembly in a futuristic factory setting]
+風格描述: Cyber-Industrial aesthetic: intricate mechanical details, exposed gear systems, metallic surfaces with rivet patterns, industrial piping, sci-fi architectural elements, TRON: Legacy inspired design language
+光影/材質: High-contrast cinematic lighting with cool blue-gray tones, dramatic rim lighting on metallic surfaces, subtle reflections bouncing off chrome and steel, 8K photorealistic quality, depth of field with soft bokeh background
+負面提示: soft lighting, pastel colors, watercolor, sketch, drawing, ambiguous atmosphere, low detail, blurry, cartoon, illustration, flat design, minimal elements → 視覺預期: massive modular industrial exoskeleton assembly in a futuristic factory setting with cyber-industrial aesthetic: intricate mechanical details, exposed gear systems, metallic surfaces with rivet patterns, industrial piping, sci-fi architectural elements, tron: legacy inspired design language, emphasizing high-contrast cinematic lighting with cool blue-gray tones, dramatic rim lighting on metallic surfaces, subtle reflections bouncing off chrome and steel, 8k photorealistic quality, depth of field with soft bokeh background
+
+**提案 2**: [Single geometric object positioned in vast white space with subtle shadow]
+風格描述: Hyper-Minimalism: clean geometric composition, limited color palette (monochrome with single accent color), expansive whitespace, intelligent composition, Apple-inspired UI aesthetic, precise lines, negative space as design element
+光影/材質: Soft directional lighting, gentle gradient background, minimal shadows, matte and gloss surface contrast, high-resolution crisp rendering, 4K clarity, subtle ambient occlusion
+負面提示: busy composition, multiple objects, clutter, colorfulness, gradients, textures, noise, decorative elements, perspective distortion, busy background → 視覺預期: single geometric object positioned in vast white space with subtle shadow with hyper-minimalism: clean geometric composition, limited color palette (monochrome with single accent color), expansive whitespace, intelligent composition, apple-inspired ui aesthetic, precise lines, negative space as design element, emphasizing soft directional lighting, gentle gradient background, minimal shadows, matte and gloss surface contrast, high-resolution crisp rendering, 4k clarity, subtle ambient occlusion
+
+**提案 3**: [Biomechanical hybrid creature with organic flow and bioluminescent patterns]
+風格描述: Bio-Organic style: flowing biological forms, neural-network vein patterns, bioluminescent glowing accents, hybrid organic-technology structure, detailed texture work, surreal anatomy, sci-fi nature fusion, intricate surface details
+光影/材質: Dramatic chiaroscuro lighting, rim lighting with bioluminescent glow, deep shadows, warm organic tones accented by cool neon accents, 8K ultra-detailed, hyper-realistic texture rendering, subsurface scattering effects
+負面提示: mechanical only, flat surface, sterile environment, minimal detail, geometric rigor, devoid of texture, monochrome, lack of organic flow, artificial rigid structure → 視覺預期: biomechanical hybrid creature with organic flow and bioluminescent patterns with bio-organic style: flowing biological forms, neural-network vein patterns, bioluminescent glowing accents, hybrid organic-technology structure, detailed texture work, surreal anatomy, sci-fi nature fusion, intricate surface details, emphasizing dramatic chiaroscuro lighting, rim lighting with bioluminescent glow, deep shadows, warm organic tones accented by cool neon accents, 8k ultra-detailed, hyper-realistic texture rendering, subsurface scattering effects
+
+**下一步**: 建議執行 `prompt-gallery-industrial-addition` 進行物理部署。

@@ -1,0 +1,50 @@
+{
+  "generated_at": "2026-12-25T05:00:00+08:00",
+  "source": "creative-engine cron (AI 內容策展專家)",
+  "trend_signals": [
+    "Editorial / Fashion Photography 強勢回歸 — 2026 Midjourney/SD 主流：art-directed 打光、bold color grading、雜誌封面構圖",
+    "Photorealism 進化：camera/lens 語彙（shot on X, depth of field, film grain）取代空泛的 'realistic'，追求 'captured not generated' 質感",
+    "3D Render / CGI Octane 風格持續走強 — 產品 mockup 與抽象概念首選",
+    "Authentic Imperfect Imagery：刻意保留的顆粒、瑕疵、不完美構圖成為高級感來源",
+    "跨風格混搭：Editorial × Surreal Experimentalism 為當前最高收藏潛力組合"
+  ],
+  "proposals": [
+    {
+      "id": "ci-2026-12-25-01",
+      "style": "Editorial Surrealism (編輯級超現實主義)",
+      "title": "大理石懸崖上的西裝棋手",
+      "core_subject": "a life-sized chess piece tailored from charcoal wool suit fabric standing on a marble cliff edge overlooking an infinite misty ocean, surreal fashion editorial",
+      "style_description": "editorial fashion photography, dramatic studio-grade lighting, high fashion composition, bold desaturated color grading with one crimson accent, magazine cover aesthetic, medium format 6x7 look",
+      "lighting_material": "single hard key light from camera left with deep falloff, glossy marble specular highlights, matte wool texture micro-detail, volumetric sea mist, cinematic depth of field f/2.8, 8k, color palette: stone grey + charcoal + crimson accent",
+      "negative_prompt": "cartoon, oversaturated, low contrast, cluttered background, human figure, text, watermark, deformed proportions, plastic texture",
+      "visual_expectation": "擬人化棋子穿著訂製西裝立於懸崖 — 時尚廣告等級的 art-directed 視覺，兼具 fashion/product 分類賣點與超現實記憶點",
+      "suggested_model": "MidJourney v7 / Krea 2",
+      "image_brief": "低角度仰拍，主體佔畫面左 1/3，右側為層次豐富的海霽縱深，負空間留給標題排版"
+    },
+    {
+      "id": "ci-2026-12-25-02",
+      "style": "Hyper-Minimal Product CGI (極簡產品 CGI)",
+      "title": "懸浮單色凝膠 — 無重力實驗室",
+      "core_subject": "a single translucent amber gel sphere suspended mid-air above a seamless warm-grey studio floor, casting a perfect soft shadow, hyper-minimal product render",
+      "style_description": "3D render, octane render, clean minimal composition, smooth materials, subsurface scattering, intentional imperfection: subtle sensor dust and micro grain for authenticity",
+      "lighting_material": "large softbox top-right, gentle gradient backdrop (warm grey to bone white), subsurface scattering inside amber gel, satin floor reflection, physically accurate shadow, 8k render, color palette: amber + bone white + warm grey",
+      "negative_prompt": "busy composition, multiple objects, harsh reflections, neon colors, sci-fi elements, text, watermark, banding, noise artifacts",
+      "visual_expectation": "一顆內透光的琥珀凝膠球懸浮於無垠攝影棚 — 蘋果級產品海報語言，product/ad-creative 分類的高轉換素材",
+      "suggested_model": "Flux 1.1 Pro / Krea 2",
+      "image_brief": "中央構圖，球體懸浮於畫面黃金點，下方柔和投影，90% 負空間"
+    },
+    {
+      "id": "ci-2026-12-25-03",
+      "style": "Photoreal Documentary Nostalgia (紀實式懷舊寫實)",
+      "title": "1997 錄影帶店的黃昏最後一卷",
+      "core_subject": "a shop owner's hand reaching for the last VHS tape on a cluttered shelf of a closing 1990s video rental store, shot from behind the counter",
+      "style_description": "photorealistic, shot on Kodak Portra 400 medium format, natural mixed lighting, high detail, realistic textures, documentary framing, candid composition",
+      "lighting_material": "warm tungsten interior light mixing with cool dusk window light, faded fluorescent flicker, dust motes in air, worn plastic and paper texture detail, film grain and slight halation, 8k, color palette: tungsten amber + institutional teal + warm shadow brown",
+      "negative_prompt": "modern signage, LED lighting, digital sharpness, HDR look, cartoon, people facing camera, text overlays, watermark, oversaturated colors",
+      "visual_expectation": "夕陽射入打烊前的錄影帶店，一隻手伸向最後一卷錄影帶 — 'captured not generated' 的紀實情緒價值，lifestyle/storytelling 分類殺手級素材",
+      "suggested_model": "MidJourney v7 / Qwen Image 2512",
+      "image_brief": "肩後窺視構圖，窗外逆光作邊緣光，貨架縱深營造層層叙事感"
+    }
+  ],
+  "next_step": "建議執行 prompt-gallery-industrial-addition 進行物理部署（生圖 → 內容真實性審核 → prompts.json 累加寫入 → build → deploy）"
+}
